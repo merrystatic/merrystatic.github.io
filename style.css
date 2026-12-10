@@ -178,3 +178,66 @@
   .live-card .platform-more>summary{min-height:39px;padding:8px 6px;font-size:10px}
   .live-card .platform-arrow{font-size:13px}
 }
+
+/* Fix: platform buttons must never overlap game title (all desktop and mobile widths). */
+#rate-page .rate-product{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+  gap:15px;
+}
+#rate-page .rate-product-info{
+  width:100%;
+  flex:0 0 auto;
+  min-width:0;
+}
+#rate-page .rate-product-name{
+  flex:1 1 auto;
+  min-width:0;
+}
+#rate-page .rate-product-name strong{
+  overflow-wrap:anywhere;
+}
+#rate-page .rate-platforms{
+  width:100%;
+  flex:0 0 auto;
+  min-width:0;
+}
+#rate-page .rate-product .platform-actions{
+  display:flex;
+  align-items:stretch;
+  flex-wrap:wrap;
+  gap:9px;
+}
+#rate-page .rate-product .platform-btn,
+#rate-page .rate-product .platform-more{
+  flex:0 1 auto;
+  min-width:0;
+  width:auto;
+}
+#rate-page .rate-product .platform-more>summary{
+  min-height:43px;
+  height:auto;
+}
+#rate-page .rate-product .platform-more-panel{
+  z-index:45;
+  min-width:max(190px,100%);
+}
+@media(max-width:650px){
+  #rate-page .rate-product .platform-actions{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+  }
+  #rate-page .rate-product .platform-btn,
+  #rate-page .rate-product .platform-more{
+    width:100%;
+    min-width:0;
+  }
+  #rate-page .rate-product .platform-more>summary{height:100%}
+  #rate-page .rate-product .platform-unreleased{grid-column:1/-1;justify-self:start}
+}
+@media(max-width:340px){
+  #rate-page .rate-product .platform-actions{grid-template-columns:1fr}
+}
