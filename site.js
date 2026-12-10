@@ -473,6 +473,7 @@
   function showPage(){
     const page=pages.includes(location.hash.substring(1))?location.hash.substring(1):"games";
     pages.forEach(id=>{document.getElementById(id+"-page").hidden=id!==page;});
+    document.body.classList.toggle("is-rate-page",page==="rate");
     document.querySelectorAll("[data-nav-link]").forEach(a=>{const active=a.dataset.navLink===page;a.classList.toggle("is-active",active);if(active)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
     menu.classList.remove("is-open");menuBtn.setAttribute("aria-expanded","false");
     if(page!=="games")window.scrollTo(0,0);
