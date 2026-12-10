@@ -14,7 +14,9 @@ window.MERRY_STATIC_GAMES = [
     description: "An icy twist on sorting. Plan each move, master colorful puzzles, and enjoy every satisfying win.",
     tags: ["Puzzle", "Relaxing"],
     googlePlay: "https://play.google.com/store/apps/details?id=com.merrystatic.chillsort",
-    appStore: ""
+    appStore: "",
+    itch: "https://merry-static-games-studio.itch.io/chill-sort",
+    gameJolt: ""
   },
   {
     id: "rocket-raid",
@@ -29,13 +31,13 @@ window.MERRY_STATIC_GAMES = [
   },
   {
     id: "blockbop",
-    name: "BlockBop",
+    name: "BlockBop: Song Puzzle",
     subtitle: "Block Puzzle",
     image: "assets/blockbop.webp",
-    status: "soon",
+    status: "live",
     description: "Build clever combos, clear the board, and chase your next high score.",
     tags: ["Puzzle", "Strategy"],
-    googlePlay: "",
+    googlePlay: "https://play.google.com/store/apps/details?id=com.merrystatic.tessera",
     appStore: ""
   },
   {
