@@ -92,3 +92,9 @@
 .live-grid:has(.live-card:nth-child(2)) .live-card{min-width:0}
 @media(max-width:900px){.about-grid{grid-template-columns:1fr}.about-side{grid-template-columns:1fr 1fr}.studio-about-page{padding:40px 0 65px}}
 @media(max-width:650px){.about-side{grid-template-columns:1fr}.about-heading>p{font-size:15px}.about-main,.about-social-box{padding:22px;border-radius:20px}.studio-about-page{padding:36px 0 65px}.live-grid:has(.live-card:nth-child(2)){grid-template-columns:1fr}}
+
+/* Global social footer */
+.footer-social{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+.footer-social a{font:800 12px 'Outfit',sans-serif;color:var(--ink);text-decoration:none;padding:8px 10px;border:1px solid var(--border);border-radius:9px;background:#fff}
+.footer-social a:hover{border-color:#a6adb9}
+@media(max-width:680px){.footer-social{width:100%;justify-content:center}}
