@@ -22,8 +22,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Buzlu topları ustalıkla sırala, zorlu düzenleri çöz ve her hamlede yeni bir tatmin yakala."
       ],
       "blockbop": [
-        "Blok Bulmacası",
-        "Akıllı kombinasyonlar kur, tahtayı temizle ve kendi rekorunun peşinden git."
+        "Müzik Temalı Bulmaca",
+        "Ritmi hisset, dikkatini topla ve yeni bulmacalarla kendine meydan oku."
       ],
       "mirrolux": [
         "Ayna ve Lazer Bulmacası",
@@ -62,8 +62,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Master icy color sorting, solve tricky layouts, and enjoy every satisfying move."
       ],
       "blockbop": [
-        "Block Puzzle",
-        "Build clever combos, clear the board, and chase your next high score."
+        "Music Puzzle",
+        "Feel the rhythm, stay focused, and challenge yourself with fresh puzzles."
       ],
       "mirrolux": [
         "Mirror & Laser Puzzle",
@@ -102,8 +102,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Triez des boules glacées, déjouez les niveaux et savourez chaque réussite."
       ],
       "blockbop": [
-        "Puzzle de blocs",
-        "Créez des combinaisons astucieuses, videz le plateau et battez vos records."
+        "Puzzle musical",
+        "Ressentez le rythme, concentrez-vous et relevez de nouveaux défis."
       ],
       "mirrolux": [
         "Puzzle de miroirs et lasers",
@@ -142,8 +142,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Sortiere eisige Kugeln, meistere knifflige Muster und genieße jeden Erfolg."
       ],
       "blockbop": [
-        "Block-Puzzle",
-        "Kombiniere clever, räume das Spielfeld ab und knacke deinen Rekord."
+        "Musik-Puzzle",
+        "Spüre den Rhythmus, bleib konzentriert und meistere neue Rätsel."
       ],
       "mirrolux": [
         "Spiegel- und Laser-Puzzle",
@@ -182,8 +182,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Ordena bolas heladas, supera desafíos y disfruta cada movimiento."
       ],
       "blockbop": [
-        "Rompecabezas de bloques",
-        "Crea combinaciones ingeniosas, despeja el tablero y supera tu récord."
+        "Puzle musical",
+        "Siente el ritmo, concéntrate y supera nuevos desafíos."
       ],
       "mirrolux": [
         "Rompecabezas de espejos y láseres",
@@ -222,8 +222,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Organize bolas geladas, vença desafios e aproveite cada jogada."
       ],
       "blockbop": [
-        "Quebra-cabeça de blocos",
-        "Crie combinações inteligentes, limpe o tabuleiro e supere seu recorde."
+        "Quebra-cabeça musical",
+        "Sinta o ritmo, concentre-se e supere novos desafios."
       ],
       "mirrolux": [
         "Quebra-cabeça de espelhos e lasers",
@@ -262,8 +262,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Susun bola es, taklukkan tantangan, dan nikmati setiap langkah memuaskan."
       ],
       "blockbop": [
-        "Puzzle Blok",
-        "Rancang kombo cerdas, bersihkan papan, dan pecahkan rekor baru."
+        "Puzzle Musik",
+        "Rasakan ritmenya, tetap fokus, dan pecahkan tantangan baru."
       ],
       "mirrolux": [
         "Puzzle Cermin dan Laser",
@@ -302,8 +302,8 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Сортируйте ледяные шары, решайте задачи и наслаждайтесь каждой победой."
       ],
       "blockbop": [
-        "Блочная головоломка",
-        "Создавайте комбинации, очищайте поле и побейте свой рекорд."
+        "Музыкальная головоломка",
+        "Почувствуйте ритм, сосредоточьтесь и решайте новые головоломки."
       ],
       "mirrolux": [
         "Головоломка с зеркалами и лазерами",
