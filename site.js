@@ -173,11 +173,11 @@
   const apps=[{id:"ms-listcep",name:"MS ListCep",image:"assets/ms-listcep-hd.svg",status:"soon",googlePlay:"",appStore:""}];
   const aboutText={
   "tr": {
-    "kicker": "BAĞIMSIZ OYUN VE YAZILIM STÜDYOSU",
+    "kicker": "BAĞIMSIZ OYUN STÜDYOSU",
     "title": "MERRY STATIC'e Hoş Geldiniz",
     "lead": "Küçük fikirlerden büyük deneyimlere. Oyun oynarken eğlenmenizi, uygulama kullanırken hayatınızı kolaylaştırmayı hedefliyoruz.",
     "missionTitle": "Biz kimiz?",
-    "mission": "MERRY STATIC Games Studio, hem keyifli mobil oyunlar hem de günlük hayatın küçük ihtiyaçlarına pratik çözümler sunan mobil uygulamalar geliştiren bağımsız bir oyun ve yazılım stüdyosudur. Her projemizde sadeliği, erişilebilirliği ve özenli bir kullanıcı deneyimini ön planda tutuyoruz.",
+    "mission": "MERRY STATIC Games Studio, hem keyifli mobil oyunlar hem de günlük hayatın küçük ihtiyaçlarına pratik çözümler sunan mobil uygulamalar geliştiren bağımsız bir oyun stüdyosudur. Her projemizde sadeliği, erişilebilirliği ve özenli bir kullanıcı deneyimini ön planda tutuyoruz.",
     "journeyTitle": "Perde arkasına davetlisin",
     "journey": "Bir fikrin ilk taslağından testlere, geliştirme sürecinden yayına kadar stüdyomuzun üretim yolculuğunu YouTube ve Instagram'da paylaşıyoruz. Yeni projelerimizi, geliştirme aşamalarını ve öğrendiklerimizi birlikte keşfedelim.",
     "projectsTitle": "Üzerinde çalıştığımız dünyalar",
@@ -206,11 +206,11 @@
     "signoff": "Küçük Oyunlar. Büyük Eğlence."
   },
   "en": {
-    "kicker": "INDEPENDENT GAME & SOFTWARE STUDIO",
+    "kicker": "INDEPENDENT GAME STUDIO",
     "title": "Welcome to MERRY STATIC",
     "lead": "From small ideas to memorable experiences. We build games that entertain and apps that make everyday life easier.",
     "missionTitle": "Who we are",
-    "mission": "MERRY STATIC Games Studio is an independent game and software studio creating enjoyable mobile games and practical apps for everyday needs. We care about simplicity, accessibility, and thoughtful experiences.",
+    "mission": "MERRY STATIC Games Studio is an independent game studio creating enjoyable mobile games and practical apps for everyday needs. We care about simplicity, accessibility, and thoughtful experiences.",
     "journeyTitle": "Behind the scenes",
     "journey": "Follow our creative process from the first idea through prototypes, testing, and release. We share development updates, upcoming projects, and behind-the-scenes stories on YouTube and Instagram.",
     "projectsTitle": "Our projects",
@@ -239,7 +239,7 @@
     "signoff": "Small Games. Big Fun."
   },
   "fr": {
-    "kicker": "STUDIO INDÉPENDANT DE JEUX ET LOGICIELS",
+    "kicker": "STUDIO DE JEUX INDÉPENDANT",
     "title": "Bienvenue chez MERRY STATIC",
     "lead": "De petites idées, de belles expériences : des jeux amusants et des applications utiles au quotidien.",
     "missionTitle": "Qui sommes-nous ?",
@@ -272,7 +272,7 @@
     "signoff": "Petits jeux. Grand plaisir."
   },
   "de": {
-    "kicker": "UNABHÄNGIGES SPIELE- & SOFTWARESTUDIO",
+    "kicker": "UNABHÄNGIGES SPIELESTUDIO",
     "title": "Willkommen bei MERRY STATIC",
     "lead": "Kleine Ideen, große Erlebnisse: unterhaltsame Spiele und praktische Apps für jeden Tag.",
     "missionTitle": "Wer wir sind",
@@ -305,11 +305,11 @@
     "signoff": "Kleine Spiele. Großer Spaß."
   },
   "es": {
-    "kicker": "ESTUDIO INDEPENDIENTE DE JUEGOS Y SOFTWARE",
+    "kicker": "ESTUDIO INDEPENDIENTE DE JUEGOS",
     "title": "Bienvenido a MERRY STATIC",
     "lead": "De pequeñas ideas a grandes experiencias. Juegos divertidos y apps que facilitan tu día.",
     "missionTitle": "Quiénes somos",
-    "mission": "MERRY STATIC Games Studio es un estudio independiente de juegos y software que crea juegos móviles entretenidos y aplicaciones prácticas, con especial atención a la sencillez y la experiencia de uso.",
+    "mission": "MERRY STATIC Games Studio es un estudio independiente de juegos que crea juegos móviles entretenidos y aplicaciones prácticas, con especial atención a la sencillez y la experiencia de uso.",
     "journeyTitle": "Detrás de las cámaras",
     "journey": "Compartimos ideas, prototipos, pruebas y lanzamientos en YouTube e Instagram para mostrar cómo desarrollamos nuestros proyectos.",
     "projectsTitle": "Nuestros proyectos",
@@ -338,7 +338,7 @@
     "signoff": "Juegos pequeños. Diversión enorme."
   },
   "pt": {
-    "kicker": "ESTÚDIO INDEPENDENTE DE JOGOS E SOFTWARE",
+    "kicker": "ESTÚDIO INDEPENDENTE DE JOGOS",
     "title": "Boas-vindas à MERRY STATIC",
     "lead": "De pequenas ideias a grandes experiências. Jogos divertidos e aplicativos úteis para o dia a dia.",
     "missionTitle": "Quem somos",
@@ -371,7 +371,7 @@
     "signoff": "Jogos pequenos. Diversão gigante."
   },
   "id": {
-    "kicker": "STUDIO GAME & PERANGKAT LUNAK INDEPENDEN",
+    "kicker": "STUDIO GAME INDEPENDEN",
     "title": "Selamat Datang di MERRY STATIC",
     "lead": "Dari ide kecil menjadi pengalaman seru. Game menghibur dan aplikasi praktis untuk keseharian.",
     "missionTitle": "Tentang kami",
@@ -404,7 +404,7 @@
     "signoff": "Game Kecil. Seru Maksimal."
   },
   "ru": {
-    "kicker": "НЕЗАВИСИМАЯ СТУДИЯ ИГР И ПРОГРАММ",
+    "kicker": "НЕЗАВИСИМАЯ ИГРОВАЯ СТУДИЯ",
     "title": "Добро пожаловать в MERRY STATIC",
     "lead": "От маленьких идей к большим впечатлениям: увлекательные игры и полезные приложения.",
     "missionTitle": "Кто мы",
