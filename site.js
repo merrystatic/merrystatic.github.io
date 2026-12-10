@@ -5,7 +5,7 @@
   const live = data.filter(game=>game.status==="live");
   const soon = data.filter(game=>game.status!=="live");
   const escapeHtml = (value)=>String(value ?? "").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
-  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com)\//.test(url||"") ? url : "";
+  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io)\//.test(url||"") ? url : "";
   const selector = document.getElementById("language");
   let lang = "tr";
   try { const stored=localStorage.getItem("merry-static-language"); if(translations[stored]) lang=stored; } catch (_) {}
@@ -171,6 +171,272 @@
   }
 };
   const apps=[{id:"ms-listcep",name:"MS ListCep",image:"assets/ms-listcep-hd.svg",status:"soon",googlePlay:"",appStore:""}];
+  const aboutText={
+  "tr": {
+    "kicker": "BAĞIMSIZ OYUN VE YAZILIM STÜDYOSU",
+    "title": "MERRY STATIC'e Hoş Geldiniz",
+    "lead": "Küçük fikirlerden büyük deneyimlere. Oyun oynarken eğlenmenizi, uygulama kullanırken hayatınızı kolaylaştırmayı hedefliyoruz.",
+    "missionTitle": "Biz kimiz?",
+    "mission": "MERRY STATIC Games Studio, hem keyifli mobil oyunlar hem de günlük hayatın küçük ihtiyaçlarına pratik çözümler sunan mobil uygulamalar geliştiren bağımsız bir oyun ve yazılım stüdyosudur. Her projemizde sadeliği, erişilebilirliği ve özenli bir kullanıcı deneyimini ön planda tutuyoruz.",
+    "journeyTitle": "Perde arkasına davetlisin",
+    "journey": "Bir fikrin ilk taslağından testlere, geliştirme sürecinden yayına kadar stüdyomuzun üretim yolculuğunu YouTube ve Instagram'da paylaşıyoruz. Yeni projelerimizi, geliştirme aşamalarını ve öğrendiklerimizi birlikte keşfedelim.",
+    "projectsTitle": "Üzerinde çalıştığımız dünyalar",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "Buzlu topları sıraladığın, çevrimdışı oynanabilen bulmaca oyunumuz. Google Play, itch.io ve başka oyun topluluklarında."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Müzik temalı bulmaca deneyimimiz. Google Play'de yayında."
+      ],
+      [
+        "ROCKET RAID",
+        "Yarış heyecanını roketler ve mücadeleyle birleştiren yeni oyunumuz. Geliştirme aşamasında."
+      ],
+      [
+        "MS ListCep",
+        "Alışveriş listelerini, geçmişini ve birim fiyatlarını kolayca takip etmeye odaklanan mobil uygulamamız. Geliştirme aşamasında."
+      ]
+    ],
+    "invite": "Geliştirme yolculuğumuza katıl, yeni yayınları kaçırma ve önerilerinle projelerimize yön ver. Birlikte büyüyelim, birlikte gelişelim!",
+    "socialKicker": "BİZİ TAKİP ET",
+    "socialTitle": "Stüdyonun mutfağından",
+    "socialBody": "Yeni oyun duyuruları, geliştirme notları ve kamera arkası içerikleri için sosyal kanallarımızdayız.",
+    "signoff": "Küçük Oyunlar. Büyük Eğlence."
+  },
+  "en": {
+    "kicker": "INDEPENDENT GAME & SOFTWARE STUDIO",
+    "title": "Welcome to MERRY STATIC",
+    "lead": "From small ideas to memorable experiences. We build games that entertain and apps that make everyday life easier.",
+    "missionTitle": "Who we are",
+    "mission": "MERRY STATIC Games Studio is an independent game and software studio creating enjoyable mobile games and practical apps for everyday needs. We care about simplicity, accessibility, and thoughtful experiences.",
+    "journeyTitle": "Behind the scenes",
+    "journey": "Follow our creative process from the first idea through prototypes, testing, and release. We share development updates, upcoming projects, and behind-the-scenes stories on YouTube and Instagram.",
+    "projectsTitle": "Our projects",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "An offline-friendly ice-ball sorting puzzle, available on Google Play and itch.io."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Our music-themed puzzle experience, now available on Google Play."
+      ],
+      [
+        "ROCKET RAID",
+        "An explosive mix of racing, rockets, and combat. In development."
+      ],
+      [
+        "MS ListCep",
+        "A simple mobile shopping list with purchase history and unit-price tracking. In development."
+      ]
+    ],
+    "invite": "Join our journey, discover new releases, and help shape our projects with your ideas. Let's grow together!",
+    "socialKicker": "FOLLOW ALONG",
+    "socialTitle": "Inside the studio",
+    "socialBody": "Find new releases, development updates, and behind-the-scenes stories on our channels.",
+    "signoff": "Small Games. Big Fun."
+  },
+  "fr": {
+    "kicker": "STUDIO INDÉPENDANT DE JEUX ET LOGICIELS",
+    "title": "Bienvenue chez MERRY STATIC",
+    "lead": "De petites idées, de belles expériences : des jeux amusants et des applications utiles au quotidien.",
+    "missionTitle": "Qui sommes-nous ?",
+    "mission": "MERRY STATIC Games Studio est un studio indépendant qui développe des jeux mobiles et des applications pratiques, en privilégiant la simplicité et la qualité d'utilisation.",
+    "journeyTitle": "Dans les coulisses",
+    "journey": "Découvrez nos idées, prototypes, tests et lancements sur YouTube et Instagram. Nous partageons notre aventure créative avec transparence.",
+    "projectsTitle": "Nos projets",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "Un jeu de tri de boules glacées jouable hors ligne, disponible sur Google Play et itch.io."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Notre jeu de réflexion musical, disponible sur Google Play."
+      ],
+      [
+        "ROCKET RAID",
+        "Courses, roquettes et combats explosifs. En développement."
+      ],
+      [
+        "MS ListCep",
+        "Une liste de courses avec historique et suivi des prix unitaires. En développement."
+      ]
+    ],
+    "invite": "Suivez notre aventure, découvrez les nouveautés et partagez vos idées. Grandissons ensemble !",
+    "socialKicker": "SUIVEZ-NOUS",
+    "socialTitle": "Dans le studio",
+    "socialBody": "Nouveautés, étapes de développement et coulisses de la création.",
+    "signoff": "Petits jeux. Grand plaisir."
+  },
+  "de": {
+    "kicker": "UNABHÄNGIGES SPIELE- & SOFTWARESTUDIO",
+    "title": "Willkommen bei MERRY STATIC",
+    "lead": "Kleine Ideen, große Erlebnisse: unterhaltsame Spiele und praktische Apps für jeden Tag.",
+    "missionTitle": "Wer wir sind",
+    "mission": "MERRY STATIC Games Studio entwickelt als unabhängiges Studio mobile Spiele und nützliche Alltags-Apps. Einfachheit und ein durchdachtes Nutzererlebnis stehen im Mittelpunkt.",
+    "journeyTitle": "Blick hinter die Kulissen",
+    "journey": "Auf YouTube und Instagram zeigen wir unsere Ideen, Prototypen, Tests und Veröffentlichungen und nehmen euch mit auf unsere Entwicklungsreise.",
+    "projectsTitle": "Unsere Projekte",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "Ein offline spielbares Eiskugel-Sortierspiel auf Google Play und itch.io."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Unser Musik-Puzzle, jetzt auf Google Play erhältlich."
+      ],
+      [
+        "ROCKET RAID",
+        "Rennen, Raketen und actionreiche Gefechte. In Entwicklung."
+      ],
+      [
+        "MS ListCep",
+        "Einkaufslisten, Verlauf und Stückpreisübersicht in einer App. In Entwicklung."
+      ]
+    ],
+    "invite": "Begleite uns, entdecke neue Spiele und gestalte mit deinen Ideen unsere Projekte mit!",
+    "socialKicker": "BLEIB DABEI",
+    "socialTitle": "Einblicke ins Studio",
+    "socialBody": "Neuigkeiten, Entwicklungsberichte und Einblicke hinter die Kulissen.",
+    "signoff": "Kleine Spiele. Großer Spaß."
+  },
+  "es": {
+    "kicker": "ESTUDIO INDEPENDIENTE DE JUEGOS Y SOFTWARE",
+    "title": "Bienvenido a MERRY STATIC",
+    "lead": "De pequeñas ideas a grandes experiencias. Juegos divertidos y apps que facilitan tu día.",
+    "missionTitle": "Quiénes somos",
+    "mission": "MERRY STATIC Games Studio es un estudio independiente de juegos y software que crea juegos móviles entretenidos y aplicaciones prácticas, con especial atención a la sencillez y la experiencia de uso.",
+    "journeyTitle": "Detrás de las cámaras",
+    "journey": "Compartimos ideas, prototipos, pruebas y lanzamientos en YouTube e Instagram para mostrar cómo desarrollamos nuestros proyectos.",
+    "projectsTitle": "Nuestros proyectos",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "Rompecabezas de bolas heladas que puedes jugar sin conexión, disponible en Google Play e itch.io."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Nuestro rompecabezas musical, disponible en Google Play."
+      ],
+      [
+        "ROCKET RAID",
+        "Carreras, cohetes y combate. En desarrollo."
+      ],
+      [
+        "MS ListCep",
+        "Lista de compras con historial y seguimiento de precios unitarios. En desarrollo."
+      ]
+    ],
+    "invite": "Únete a nuestro viaje, descubre novedades y comparte ideas para ayudarnos a mejorar.",
+    "socialKicker": "SÍGUENOS",
+    "socialTitle": "Dentro del estudio",
+    "socialBody": "Nuevos lanzamientos, desarrollo y contenido entre bastidores.",
+    "signoff": "Juegos pequeños. Diversión enorme."
+  },
+  "pt": {
+    "kicker": "ESTÚDIO INDEPENDENTE DE JOGOS E SOFTWARE",
+    "title": "Boas-vindas à MERRY STATIC",
+    "lead": "De pequenas ideias a grandes experiências. Jogos divertidos e aplicativos úteis para o dia a dia.",
+    "missionTitle": "Quem somos",
+    "mission": "A MERRY STATIC Games Studio é um estúdio independente que desenvolve jogos mobile e aplicativos práticos com foco em simplicidade e boa experiência de uso.",
+    "journeyTitle": "Nos bastidores",
+    "journey": "Compartilhamos ideias, protótipos, testes e lançamentos no YouTube e Instagram, mostrando nossa jornada de desenvolvimento.",
+    "projectsTitle": "Nossos projetos",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "Quebra-cabeça de bolas geladas que funciona offline, disponível no Google Play e itch.io."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Nosso quebra-cabeça musical, disponível no Google Play."
+      ],
+      [
+        "ROCKET RAID",
+        "Corridas, foguetes e combates explosivos. Em desenvolvimento."
+      ],
+      [
+        "MS ListCep",
+        "Lista de compras com histórico e acompanhamento de preços unitários. Em desenvolvimento."
+      ]
+    ],
+    "invite": "Acompanhe nossa jornada, descubra lançamentos e contribua com suas ideias!",
+    "socialKicker": "ACOMPANHE",
+    "socialTitle": "Por dentro do estúdio",
+    "socialBody": "Novidades, atualizações de desenvolvimento e bastidores.",
+    "signoff": "Jogos pequenos. Diversão gigante."
+  },
+  "id": {
+    "kicker": "STUDIO GAME & PERANGKAT LUNAK INDEPENDEN",
+    "title": "Selamat Datang di MERRY STATIC",
+    "lead": "Dari ide kecil menjadi pengalaman seru. Game menghibur dan aplikasi praktis untuk keseharian.",
+    "missionTitle": "Tentang kami",
+    "mission": "MERRY STATIC Games Studio adalah studio independen yang mengembangkan game mobile dan aplikasi praktis, dengan fokus pada kemudahan dan pengalaman pengguna.",
+    "journeyTitle": "Di balik layar",
+    "journey": "Ikuti perjalanan ide, prototipe, pengujian, hingga rilis melalui YouTube dan Instagram. Kami membagikan proses pengembangan secara terbuka.",
+    "projectsTitle": "Proyek kami",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "Puzzle menyusun bola es yang bisa dimainkan offline, tersedia di Google Play dan itch.io."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Puzzle bertema musik kami, sudah tersedia di Google Play."
+      ],
+      [
+        "ROCKET RAID",
+        "Balapan cepat, roket, dan pertempuran seru. Dalam pengembangan."
+      ],
+      [
+        "MS ListCep",
+        "Daftar belanja dengan riwayat dan catatan harga satuan. Dalam pengembangan."
+      ]
+    ],
+    "invite": "Ikuti perjalanan kami, temukan rilis baru, dan bantu membentuk proyek dengan ide-ide Anda!",
+    "socialKicker": "IKUTI KAMI",
+    "socialTitle": "Di dalam studio",
+    "socialBody": "Rilis baru, pembaruan pengembangan, dan cerita di balik layar.",
+    "signoff": "Game Kecil. Seru Maksimal."
+  },
+  "ru": {
+    "kicker": "НЕЗАВИСИМАЯ СТУДИЯ ИГР И ПРОГРАММ",
+    "title": "Добро пожаловать в MERRY STATIC",
+    "lead": "От маленьких идей к большим впечатлениям: увлекательные игры и полезные приложения.",
+    "missionTitle": "Кто мы",
+    "mission": "MERRY STATIC Games Studio — независимая студия, создающая мобильные игры и практичные приложения. Мы ценим простоту и удобство.",
+    "journeyTitle": "За кулисами",
+    "journey": "В YouTube и Instagram мы рассказываем о создании проектов: от идеи и прототипа до тестирования и выпуска.",
+    "projectsTitle": "Наши проекты",
+    "projects": [
+      [
+        "Chill Sort: Ice Ball Puzzle",
+        "Головоломка с ледяными шарами без обязательного интернета, доступна в Google Play и itch.io."
+      ],
+      [
+        "BlockBop: Song Puzzle",
+        "Наша музыкальная головоломка уже в Google Play."
+      ],
+      [
+        "ROCKET RAID",
+        "Гонки, ракеты и взрывные сражения. В разработке."
+      ],
+      [
+        "MS ListCep",
+        "Список покупок с историей и учётом цен за единицу. В разработке."
+      ]
+    ],
+    "invite": "Следите за нашей работой, узнавайте о новинках и делитесь идеями. Давайте расти вместе!",
+    "socialKicker": "ПОДПИСЫВАЙТЕСЬ",
+    "socialTitle": "Жизнь студии",
+    "socialBody": "Анонсы, этапы разработки и закулисные истории.",
+    "signoff": "Маленькие игры. Большое веселье."
+  }
+};
   const pages=["about","games","apps","rate","contact"];
   const menu=document.getElementById("studio-nav");
   const menuBtn=document.getElementById("studio-menu-btn");
@@ -198,7 +464,7 @@
     const t=labels[lang]||labels.en;
     const nav=navLabels[lang]||navLabels.en;
     pages.forEach((id,i)=>{document.querySelector('[data-nav-link="'+id+'"]').textContent=nav[i];});
-    document.getElementById("about-title").textContent=t[0];
+    // About content is rendered by render() in the selected language.
     document.getElementById("rate-title").textContent=t[1];document.getElementById("rate-description").textContent=t[2];
     document.getElementById("contact-title").textContent=t[3];document.getElementById("contact-intro").textContent=t[4];
     ["label-type","label-product","label-topic","label-message","contact-submit","contact-hint"].forEach((id,i)=>{document.getElementById(id).textContent=t[5+i];});
@@ -290,6 +556,17 @@
     plainText("#game-count",`${String(live.length).padStart(2,"0")} ${t.liveShort} · ${String(soon.length).padStart(2,"0")} ${t.soon}`);
     plainText("#soon-count",`${String(soon.length).padStart(2,"0")} ${t.upcoming}`);
     renderOther();
+    const ab=aboutText[lang]||aboutText.tr;
+    plainText("#about-kicker",ab.kicker);
+    htmlText("#about-title",escapeHtml(ab.title)+"<span class='period'>.</span>");
+    plainText("#about-lead",ab.lead);
+    plainText("#about-mission-title",ab.missionTitle);plainText("#about-mission-body",ab.mission);
+    plainText("#about-journey-title",ab.journeyTitle);plainText("#about-journey-body",ab.journey);
+    plainText("#about-projects-title",ab.projectsTitle);
+    document.getElementById("about-projects").innerHTML=ab.projects.map(([name,description])=>'<div class="about-project"><span class="about-project-star">✦</span><div><strong>'+escapeHtml(name)+'</strong><p>'+escapeHtml(description)+'</p></div></div>').join("");
+    plainText("#about-invite",ab.invite);
+    plainText("#about-social-kicker",ab.socialKicker);plainText("#about-social-title",ab.socialTitle);
+    plainText("#about-social-body",ab.socialBody);plainText("#about-signoff",ab.signoff);
     const at=appText[lang]||appText.tr;
     plainText("#apps-kicker",at.kicker);
     htmlText("#apps-title",escapeHtml(at.title)+"<span class='period'>.</span>");
@@ -299,7 +576,7 @@
     const gameText = g=>t.games?.[g.id] || [g.subtitle,g.description];
     document.getElementById("live-games").innerHTML=live.map(g=>{
       const [subtitle,description]=gameText(g);
-      return `<article class="live-card"><img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.name)}" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>${escapeHtml(t.live)}</span><h3>${escapeHtml(g.name)}</h3><p class="subtitle">${escapeHtml(subtitle)}</p><p class="desc">${escapeHtml(description)}</p><div class="store-buttons">${action(g.googlePlay,t.googlePlay)}${action(g.appStore,t.appStore,"secondary")}</div></div><span class="corner-orb"></span></article>`;
+      return `<article class="live-card"><img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.name)}" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>${escapeHtml(t.live)}</span><h3>${escapeHtml(g.name)}</h3><p class="subtitle">${escapeHtml(subtitle)}</p><p class="desc">${escapeHtml(description)}</p><div class="store-buttons">${action(g.googlePlay,t.googlePlay)}${action(g.appStore,t.appStore,"secondary")}${action(g.itch,"itch.io","secondary")}${action(g.gameJolt,"Game Jolt","secondary")}</div></div><span class="corner-orb"></span></article>`;
     }).join("");
     document.getElementById("soon-games").innerHTML=soon.map(g=>{
       const [subtitle,description]=gameText(g);
