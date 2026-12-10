@@ -5,7 +5,7 @@
   const live = data.filter(game=>game.status==="live");
   const soon = data.filter(game=>game.status!=="live");
   const escapeHtml = (value)=>String(value ?? "").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
-  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io)\//.test(url||"") ? url : "";
+  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io|gamejolt\.com)\//.test(url||"") ? url : "";
   const selector = document.getElementById("language");
   let lang = "tr";
   try { const stored=localStorage.getItem("merry-static-language"); if(translations[stored]) lang=stored; } catch (_) {}
