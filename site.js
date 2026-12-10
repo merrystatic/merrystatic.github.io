@@ -10,7 +10,33 @@
   let lang = "tr";
   try { const stored=localStorage.getItem("merry-static-language"); if(translations[stored]) lang=stored; } catch (_) {}
   selector.value=lang;
-  const action=(url,label,extra="")=>safeLink(url)?`<a class="store-button ${extra}" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(label)}">${escapeHtml(label)} <span aria-hidden="true">↗</span></a>`:"";
+  // Platform catalog: only configured live links are displayed. Priority: Google Play, App Store, itch.io, then others.
+  const platformCatalog=[
+    {field:"googlePlay",label:"Google Play",theme:"google",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#32d96e" d="M3 2.5v19l10-9.5Z"/><path fill="#4db5ff" d="m3 2.5 12.6 7.6-2.6 2.1Z"/><path fill="#ffd54a" d="m13 12 2.6-2 5 3-5 3Z"/><path fill="#ff6b60" d="m3 21.5 12.6-7.5-2.6-2Z"/></svg>'},
+    {field:"appStore",label:"App Store",theme:"apple",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 4 20M15 4l5 16M5 16h14M8 6h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'},
+    {field:"itch",label:"itch.io",theme:"itch",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16l2 6v4a3 3 0 0 1-3 3h-1v4H6v-4H5a3 3 0 0 1-3-3v-4Zm2 6v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4ZM9 19h6v-3H9Z"/></svg>'},
+    {field:"gameJolt",label:"Game Jolt",theme:"jolt",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 1 5 13h6l-2 10 11-14h-7Z"/></svg>'}
+  ];
+  const platformCopy={
+    tr:{other:"Diğer Platformlar",soon:"Henüz yayınlanmadı",published:"Yayında",released:"Yayındaki oyunlar",upcoming:"Geliştirme aşamasında",rateIntro:"Oyunlarımızı oynadığın platformda değerlendirebilir, yorumlarınla gelişimimize destek olabilirsin.",follow:"Bizi Takip Et!",followDesc:"Yeni oyun ve güncellemelerden haberdar ol."},
+    en:{other:"Other Platforms",soon:"Not released yet",published:"Available",released:"Released games",upcoming:"In development",rateIntro:"Find our games on your favorite platforms and support us with your feedback.",follow:"Follow Us!",followDesc:"Discover new games and updates."},
+    fr:{other:"Autres plateformes",soon:"Pas encore publié",published:"Disponible",released:"Jeux disponibles",upcoming:"En développement",rateIntro:"Découvrez nos jeux et soutenez-nous avec vos avis.",follow:"Suivez-nous !",followDesc:"Nouveautés et mises à jour."},
+    de:{other:"Weitere Plattformen",soon:"Noch nicht veröffentlicht",published:"Verfügbar",released:"Veröffentlichte Spiele",upcoming:"In Entwicklung",rateIntro:"Entdecke unsere Spiele und unterstütze uns mit deinem Feedback.",follow:"Folge uns!",followDesc:"Neue Spiele und Updates."},
+    es:{other:"Otras plataformas",soon:"Aún no publicado",published:"Disponible",released:"Juegos publicados",upcoming:"En desarrollo",rateIntro:"Descubre nuestros juegos y apóyanos con tus reseñas.",follow:"¡Síguenos!",followDesc:"Nuevos juegos y novedades."},
+    pt:{other:"Outras plataformas",soon:"Ainda não lançado",published:"Disponível",released:"Jogos lançados",upcoming:"Em desenvolvimento",rateIntro:"Conheça nossos jogos e nos apoie com seus comentários.",follow:"Siga-nos!",followDesc:"Novos jogos e atualizações."},
+    id:{other:"Platform Lainnya",soon:"Belum dirilis",published:"Tersedia",released:"Game yang dirilis",upcoming:"Dalam pengembangan",rateIntro:"Temukan game kami dan dukung kami dengan ulasan Anda.",follow:"Ikuti Kami!",followDesc:"Game baru dan pembaruan."},
+    ru:{other:"Другие платформы",soon:"Ещё не выпущено",published:"Доступно",released:"Выпущенные игры",upcoming:"В разработке",rateIntro:"Играйте на удобной платформе и поддержите нас отзывом.",follow:"Подписывайтесь!",followDesc:"Новые игры и обновления."}
+  };
+  const availablePlatforms=(game)=>platformCatalog.filter(p=>safeLink(game[p.field]));
+  const platformButton=(game,p)=>'<a class="platform-btn platform-'+p.theme+'" href="'+escapeHtml(game[p.field])+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml(game.name+' — '+p.label)+'"><span class="platform-icon">'+p.icon+'</span><span class="platform-name">'+escapeHtml(p.label)+'</span><span class="platform-arrow" aria-hidden="true">↗</span></a>';
+  const platformActions=(game,group="game")=>{
+    const links=availablePlatforms(game), wording=platformCopy[lang]||platformCopy.en;
+    if(!links.length)return '<span class="platform-unreleased">'+escapeHtml(wording.soon)+'</span>';
+    const primary=links.slice(0,2).map(p=>platformButton(game,p)).join("");
+    const secondary=links.slice(2);
+    const more=secondary.length?'<details class="platform-more"><summary aria-label="'+escapeHtml(wording.other)+'">'+escapeHtml(wording.other)+' <span aria-hidden="true">＋</span></summary><div class="platform-more-panel">'+secondary.map(p=>platformButton(game,p)).join("")+'</div></details>':"";
+    return '<div class="platform-actions platform-actions-'+group+'">'+primary+more+'</div>';
+  };
 
   const navLabels={
     tr:["Hakkımızda","Oyunlar","Uygulamalar","Bizi Puanla","İletişim"],
@@ -471,10 +497,12 @@
     contactType.options[0].textContent=t[11];contactType.options[1].textContent=t[12];
     ["complaint","suggestion","feedback","other"].forEach((v,i)=>{topic.options[i].textContent=t[13+i];});
     appName.placeholder=t[17];document.getElementById("contact-message").placeholder=t[19];
-    document.getElementById("rate-list").innerHTML=[...data,...apps].map(g=>{
-      const links=[g.googlePlay?'<a href="'+escapeHtml(g.googlePlay)+'" target="_blank" rel="noopener noreferrer">Google Play ↗</a>':"",g.appStore?'<a href="'+escapeHtml(g.appStore)+'" target="_blank" rel="noopener noreferrer">App Store ↗</a>':""].filter(Boolean).join("");
-      return '<div class="rate-item"><strong>'+escapeHtml(g.name)+'</strong><div class="rate-actions">'+(links||'<small>'+escapeHtml(t[18])+'</small>')+'</div></div>';
-    }).join("");
+    const wording=platformCopy[lang]||platformCopy.en;
+    document.getElementById("rate-description").textContent=wording.rateIntro;
+    const rateCard=(g)=>'<article class="rate-product"><div class="rate-product-info"><img class="rate-icon" src="'+escapeHtml(g.image)+'" alt="" loading="lazy"/><div class="rate-product-name"><strong>'+escapeHtml(g.name)+'</strong><span>'+escapeHtml(g.status==="live"?wording.published:wording.upcoming)+'</span></div></div><div class="rate-platforms">'+platformActions(g,"rate")+'</div></article>';
+    const released=live.map(rateCard).join("");
+    const unreleased=[...soon,...apps].map(g=>rateCard({...g,status:"soon"})).join("");
+    document.getElementById("rate-list").innerHTML='<div class="rate-list-head"><span class="rate-section-dot"></span>'+escapeHtml(wording.released)+'</div><div class="rate-products">'+released+'</div><div class="rate-list-head rate-upcoming-head"><span class="rate-section-dot"></span>'+escapeHtml(wording.upcoming)+'</div><div class="rate-products rate-products-soon">'+unreleased+'</div><div class="rate-follow"><div><strong>'+escapeHtml(wording.follow)+'</strong><p>'+escapeHtml(wording.followDesc)+'</p></div><div class="rate-follow-links"><a href="https://www.youtube.com/channel/UCn2BWX-E-0_g5EwpcqCkIXA" target="_blank" rel="noopener noreferrer">▶ YouTube ↗</a><a href="https://www.instagram.com/merrystaticgamesstudio/" target="_blank" rel="noopener noreferrer">◎ Instagram ↗</a></div></div>';
   }
   menuBtn.addEventListener("click",()=>{const opened=!menu.classList.contains("is-open");menu.classList.toggle("is-open",opened);menuBtn.setAttribute("aria-expanded",String(opened));});
   window.addEventListener("hashchange",showPage);
@@ -576,7 +604,7 @@
     const gameText = g=>t.games?.[g.id] || [g.subtitle,g.description];
     document.getElementById("live-games").innerHTML=live.map(g=>{
       const [subtitle,description]=gameText(g);
-      return `<article class="live-card"><img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.name)}" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>${escapeHtml(t.live)}</span><h3>${escapeHtml(g.name)}</h3><p class="subtitle">${escapeHtml(subtitle)}</p><p class="desc">${escapeHtml(description)}</p><div class="store-buttons">${action(g.googlePlay,t.googlePlay)}${action(g.appStore,t.appStore,"secondary")}${action(g.itch,"itch.io","secondary")}${action(g.gameJolt,"Game Jolt","secondary")}</div></div><span class="corner-orb"></span></article>`;
+      return `<article class="live-card"><img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.name)}" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>${escapeHtml(t.live)}</span><h3>${escapeHtml(g.name)}</h3><p class="subtitle">${escapeHtml(subtitle)}</p><p class="desc">${escapeHtml(description)}</p><div class="store-buttons">${platformActions(g,"game")}</div></div><span class="corner-orb"></span></article>`;
     }).join("");
     document.getElementById("soon-games").innerHTML=soon.map(g=>{
       const [subtitle,description]=gameText(g);
