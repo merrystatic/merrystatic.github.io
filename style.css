@@ -241,3 +241,6 @@
 @media(max-width:340px){
   #rate-page .rate-product .platform-actions{grid-template-columns:1fr}
 }
+
+/* Social links already appear in the rate page follow panel; no duplicate in footer. */
+body.is-rate-page .footer-social{display:none}
