@@ -16,7 +16,7 @@
     {field:"appStore",label:"App Store",theme:"apple",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 4 20M15 4l5 16M5 16h14M8 6h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'},
     {field:"itch",label:"itch.io",theme:"itch",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16l2 6v4a3 3 0 0 1-3 3h-1v4H6v-4H5a3 3 0 0 1-3-3v-4Zm2 6v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4ZM9 19h6v-3H9Z"/></svg>'},
     {field:"gameJolt",label:"Game Jolt",theme:"jolt",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 1 5 13h6l-2 10 11-14h-7Z"/></svg>'},
-    {field:"y8",label:"Y8",theme:"y8",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="2.5" width="21" height="19" rx="5" fill="currentColor" opacity=".15"/><text x="12" y="16.2" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="12.5" fill="currentColor">Y8</text></svg>'}
+    {field:"y8",label:"Y8",theme:"y8",icon:'<img class="platform-y8-logo" src="assets/y8-logo.png" alt="" aria-hidden="true" width="25" height="18" />'}
   ];
   const platformCopy={
     tr:{other:"Diğer Platformlar",soon:"Henüz yayınlanmadı",published:"Yayında",released:"Yayındaki oyunlar",upcoming:"Geliştirme aşamasında",rateIntro:"Oyunlarımızı oynadığın platformda değerlendirebilir, yorumlarınla gelişimimize destek olabilirsin.",follow:"Bizi Takip Et!",followDesc:"Yeni oyun ve güncellemelerden haberdar ol."},
@@ -215,7 +215,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Müzik temalı bulmaca deneyimimiz. Google Play'de yayında."
+        "Müzik temalı bulmaca deneyimimiz. Google Play ve itch.io'da yayında."
       ],
       [
         "ROCKET RAID",
@@ -248,7 +248,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Our music-themed puzzle experience, now available on Google Play."
+        "Our music-themed puzzle experience, now available on Google Play and itch.io."
       ],
       [
         "ROCKET RAID",
@@ -281,7 +281,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Notre jeu de réflexion musical, disponible sur Google Play."
+        "Notre jeu de réflexion musical, disponible sur Google Play et itch.io."
       ],
       [
         "ROCKET RAID",
@@ -314,7 +314,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Unser Musik-Puzzle, jetzt auf Google Play erhältlich."
+        "Unser Musik-Puzzle, jetzt auf Google Play und itch.io erhältlich."
       ],
       [
         "ROCKET RAID",
@@ -347,7 +347,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Nuestro rompecabezas musical, disponible en Google Play."
+        "Nuestro rompecabezas musical, disponible en Google Play e itch.io."
       ],
       [
         "ROCKET RAID",
@@ -380,7 +380,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Nosso quebra-cabeça musical, disponível no Google Play."
+        "Nosso quebra-cabeça musical, disponível no Google Play e itch.io."
       ],
       [
         "ROCKET RAID",
@@ -413,7 +413,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Puzzle bertema musik kami, sudah tersedia di Google Play."
+        "Puzzle bertema musik kami, sudah tersedia di Google Play dan itch.io."
       ],
       [
         "ROCKET RAID",
@@ -446,7 +446,7 @@
       ],
       [
         "BlockBop: Song Puzzle",
-        "Наша музыкальная головоломка уже в Google Play."
+        "Наша музыкальная головоломка уже в Google Play и itch.io."
       ],
       [
         "ROCKET RAID",

@@ -248,3 +248,6 @@ body.is-rate-page .footer-social{display:none}
 /* Y8 game platform link — warm brand accent in MERRY STATIC's soft theme */
 .platform-btn.platform-y8{color:#ad3a19;background:linear-gradient(110deg,#fff3ea,#fffaf2);border-color:#ffd2b1}
 .platform-btn.platform-y8:hover{border-color:#ffaf75}
+
+/* Original Y8 pixel logo supplied by the studio. */
+.platform-btn.platform-y8 .platform-y8-logo{display:inline-block;width:25px;height:18px;object-fit:contain;image-rendering:pixelated;vertical-align:middle;flex:none}

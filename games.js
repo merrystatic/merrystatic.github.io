@@ -39,7 +39,8 @@ window.MERRY_STATIC_GAMES = [
     description: "Build clever combos, clear the board, and chase your next high score.",
     tags: ["Puzzle", "Strategy"],
     googlePlay: "https://play.google.com/store/apps/details?id=com.merrystatic.tessera",
-    appStore: ""
+    appStore: "",
+    itch: "https://merry-static-games-studio.itch.io/blockbop"
   },
   {
     id: "mirrolux",
