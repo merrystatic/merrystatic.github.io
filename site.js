@@ -5,7 +5,7 @@
   const live = data.filter(game=>game.status==="live");
   const soon = data.filter(game=>game.status!=="live");
   const escapeHtml = (value)=>String(value ?? "").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
-  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io|gamejolt\.com)\//.test(url||"") ? url : "";
+  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io|gamejolt\.com|(?:www\.)?y8\.com)\//.test(url||"") ? url : "";
   const selector = document.getElementById("language");
   let lang = "tr";
   try { const stored=localStorage.getItem("merry-static-language"); if(translations[stored]) lang=stored; } catch (_) {}
@@ -15,7 +15,8 @@
     {field:"googlePlay",label:"Google Play",theme:"google",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#32d96e" d="M3 2.5v19l10-9.5Z"/><path fill="#4db5ff" d="m3 2.5 12.6 7.6-2.6 2.1Z"/><path fill="#ffd54a" d="m13 12 2.6-2 5 3-5 3Z"/><path fill="#ff6b60" d="m3 21.5 12.6-7.5-2.6-2Z"/></svg>'},
     {field:"appStore",label:"App Store",theme:"apple",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 4 20M15 4l5 16M5 16h14M8 6h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'},
     {field:"itch",label:"itch.io",theme:"itch",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16l2 6v4a3 3 0 0 1-3 3h-1v4H6v-4H5a3 3 0 0 1-3-3v-4Zm2 6v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4ZM9 19h6v-3H9Z"/></svg>'},
-    {field:"gameJolt",label:"Game Jolt",theme:"jolt",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 1 5 13h6l-2 10 11-14h-7Z"/></svg>'}
+    {field:"gameJolt",label:"Game Jolt",theme:"jolt",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 1 5 13h6l-2 10 11-14h-7Z"/></svg>'},
+    {field:"y8",label:"Y8",theme:"y8",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="2.5" width="21" height="19" rx="5" fill="currentColor" opacity=".15"/><text x="12" y="16.2" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="12.5" fill="currentColor">Y8</text></svg>'}
   ];
   const platformCopy={
     tr:{other:"Diğer Platformlar",soon:"Henüz yayınlanmadı",published:"Yayında",released:"Yayındaki oyunlar",upcoming:"Geliştirme aşamasında",rateIntro:"Oyunlarımızı oynadığın platformda değerlendirebilir, yorumlarınla gelişimimize destek olabilirsin.",follow:"Bizi Takip Et!",followDesc:"Yeni oyun ve güncellemelerden haberdar ol."},
