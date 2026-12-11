@@ -40,7 +40,8 @@ window.MERRY_STATIC_GAMES = [
     tags: ["Puzzle", "Strategy"],
     googlePlay: "https://play.google.com/store/apps/details?id=com.merrystatic.tessera",
     appStore: "",
-    itch: "https://merry-static-games-studio.itch.io/blockbop"
+    itch: "https://merry-static-games-studio.itch.io/blockbop",
+    gameJolt: "https://gamejolt.com/games/blockbop/1128516"
   },
   {
     id: "mirrolux",
