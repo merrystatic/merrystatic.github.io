@@ -244,3 +244,7 @@
 
 /* Social links already appear in the rate page follow panel; no duplicate in footer. */
 body.is-rate-page .footer-social{display:none}
+
+/* Y8 game platform link — warm brand accent in MERRY STATIC's soft theme */
+.platform-btn.platform-y8{color:#ad3a19;background:linear-gradient(110deg,#fff3ea,#fffaf2);border-color:#ffd2b1}
+.platform-btn.platform-y8:hover{border-color:#ffaf75}
