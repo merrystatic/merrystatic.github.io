@@ -16,7 +16,8 @@ window.MERRY_STATIC_GAMES = [
     googlePlay: "https://play.google.com/store/apps/details?id=com.merrystatic.chillsort",
     appStore: "",
     itch: "https://merry-static-games-studio.itch.io/chill-sort",
-    gameJolt: "https://gamejolt.com/games/chill-sort/1125254"
+    gameJolt: "https://gamejolt.com/games/chill-sort/1125254",
+    y8: "https://y8.com/games/chill_sort"
   },
   {
     id: "rocket-raid",
