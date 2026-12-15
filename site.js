@@ -222,6 +222,10 @@
         "Yarış heyecanını roketler ve mücadeleyle birleştiren yeni oyunumuz. Geliştirme aşamasında."
       ],
       [
+        "HOOPNAUT",
+        "Parmağını ters yönde iterek basketbol topunu potalara ulaştırdığın uzay macerası. Klasik ve Sonsuz mod, gittikçe azalan yer çekimi, günlük kapsüller, dünya turu, MS ödülleri ve görevler. Geliştirme aşamasında."
+      ],
+      [
         "MS ListCep",
         "Alışveriş listelerini, geçmişini ve birim fiyatlarını kolayca takip etmeye odaklanan mobil uygulamamız. Geliştirme aşamasında."
       ]
@@ -253,6 +257,10 @@
       [
         "ROCKET RAID",
         "An explosive mix of racing, rockets, and combat. In development."
+      ],
+      [
+        "HOOPNAUT",
+        "A cosmic basketball adventure: flick your ball through hoops from Earth into space. Classic and Endless modes, changing gravity, daily capsules, worlds to explore, MS rewards and missions. In development."
       ],
       [
         "MS ListCep",
@@ -288,6 +296,10 @@
         "Courses, roquettes et combats explosifs. En développement."
       ],
       [
+        "HOOPNAUT",
+        "Une aventure de basket spatial : propulse le ballon dans les paniers de la Terre à l'espace. Modes Classique et Infini, gravité variable, capsules quotidiennes et missions. En développement."
+      ],
+      [
         "MS ListCep",
         "Une liste de courses avec historique et suivi des prix unitaires. En développement."
       ]
@@ -319,6 +331,10 @@
       [
         "ROCKET RAID",
         "Rennen, Raketen und actionreiche Gefechte. In Entwicklung."
+      ],
+      [
+        "HOOPNAUT",
+        "Ein Weltraum-Basketballabenteuer mit Körben von der Erde bis ins All. Klassik- und Endlosmodus, wechselnde Schwerkraft, tägliche Kapseln und Missionen. In Entwicklung."
       ],
       [
         "MS ListCep",
@@ -354,6 +370,10 @@
         "Carreras, cohetes y combate. En desarrollo."
       ],
       [
+        "HOOPNAUT",
+        "Una aventura de baloncesto desde la Tierra hasta el espacio. Modos Clásico e Infinito, gravedad cambiante, cápsulas diarias, recompensas y misiones. En desarrollo."
+      ],
+      [
         "MS ListCep",
         "Lista de compras con historial y seguimiento de precios unitarios. En desarrollo."
       ]
@@ -385,6 +405,10 @@
       [
         "ROCKET RAID",
         "Corridas, foguetes e combates explosivos. Em desenvolvimento."
+      ],
+      [
+        "HOOPNAUT",
+        "Uma aventura de basquete da Terra ao espaço. Modos Clássico e Infinito, gravidade variável, cápsulas diárias, recompensas e missões. Em desenvolvimento."
       ],
       [
         "MS ListCep",
@@ -420,6 +444,10 @@
         "Balapan cepat, roket, dan pertempuran seru. Dalam pengembangan."
       ],
       [
+        "HOOPNAUT",
+        "Petualangan bola basket dari Bumi ke luar angkasa. Mode Klasik dan Tanpa Akhir, gravitasi berubah, kapsul harian, hadiah, dan misi. Dalam pengembangan."
+      ],
+      [
         "MS ListCep",
         "Daftar belanja dengan riwayat dan catatan harga satuan. Dalam pengembangan."
       ]
@@ -451,6 +479,10 @@
       [
         "ROCKET RAID",
         "Гонки, ракеты и взрывные сражения. В разработке."
+      ],
+      [
+        "HOOPNAUT",
+        "Космический баскетбол от Земли до далёких планет. Классический и бесконечный режимы, меняющаяся гравитация, ежедневные капсулы, награды и задания. В разработке."
       ],
       [
         "MS ListCep",

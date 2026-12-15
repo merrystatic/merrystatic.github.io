@@ -31,6 +31,17 @@ window.MERRY_STATIC_GAMES = [
     appStore: ""
   },
   {
+    id: "hoopnaut",
+    name: "HOOPNAUT",
+    subtitle: "Cosmic Basketball Adventure",
+    image: "assets/hoopnaut.webp",
+    status: "soon",
+    description: "Flick the ball through gravity-defying hoops, travel from Earth to space, and master daily cosmic challenges.",
+    tags: ["Arcade", "Basketball", "Space"],
+    googlePlay: "",
+    appStore: ""
+  },
+  {
     id: "blockbop",
     name: "BlockBop: Song Puzzle",
     subtitle: "Block Puzzle",

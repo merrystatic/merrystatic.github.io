@@ -33,7 +33,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Vida Bulmacası",
         "Hamlelerini önceden planla, vidaları serbest bırak ve mekanik sırları çöz."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Uzay Basketbolu",
+      "Topu parmağınla ters yönde it, potalara isabet ettir ve Dünya'dan uzaya uzanan bölümlerde yer çekimine meydan oku. Klasik ve Sonsuz modlar, günlük kapsül ve görevler seni bekliyor."
+    ],
+    "rocket-raid": [
         "Silahlı Arcade Yarış",
         "Nitroyu ateşle, roketleri fırlat ve patlamalar arasında bitiş çizgisine ilk ulaş."
       ]
@@ -73,7 +77,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Screw Puzzle",
         "Think ahead, free every screw, and crack each mechanical challenge."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Cosmic Basketball",
+      "Flick the ball into hoops as you rise from Earth into space. Master changing gravity, Classic and Endless modes, daily capsules, and missions."
+    ],
+    "rocket-raid": [
         "Combat Racing",
         "Ignite the nitro, unleash your rockets, and blast through chaos to the finish line."
       ]
@@ -113,7 +121,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Puzzle de vis",
         "Anticipez chaque mouvement, libérez les vis et résolvez les défis mécaniques."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Basket cosmique",
+      "Propulse le ballon dans les paniers de la Terre à l'espace. Défie la gravité avec les modes Classique et Infini, les capsules quotidiennes et les missions."
+    ],
+    "rocket-raid": [
         "Course de combat",
         "Activez le nitro, lancez des roquettes et foncez vers la victoire."
       ]
@@ -153,7 +165,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Schrauben-Puzzle",
         "Plane voraus, löse jede Schraube und meistere mechanische Herausforderungen."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Kosmischer Basketball",
+      "Schnippe den Ball durch Körbe von der Erde bis ins All. Meistere wechselnde Schwerkraft, Klassik- und Endlosmodus sowie tägliche Kapseln und Missionen."
+    ],
+    "rocket-raid": [
         "Kampfrennen",
         "Zünde den Nitro, feuere Raketen ab und kämpfe dich bis zur Ziellinie."
       ]
@@ -193,7 +209,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Rompecabezas de tornillos",
         "Planea cada paso, libera los tornillos y supera retos mecánicos."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Baloncesto cósmico",
+      "Lanza la pelota a las canastas desde la Tierra hasta el espacio. Supera la gravedad con los modos Clásico e Infinito, cápsulas diarias y misiones."
+    ],
+    "rocket-raid": [
         "Carreras de combate",
         "Activa el nitro, dispara cohetes y cruza la meta entre explosiones."
       ]
@@ -233,7 +253,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Quebra-cabeça de parafusos",
         "Planeje cada movimento, solte os parafusos e vença desafios mecânicos."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Basquete cósmico",
+      "Arremesse a bola nas cestas da Terra ao espaço. Desafie a gravidade nos modos Clássico e Infinito, com cápsulas diárias e missões."
+    ],
+    "rocket-raid": [
         "Corrida de combate",
         "Ative o nitro, lance foguetes e avance pelas explosões até a vitória."
       ]
@@ -273,7 +297,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Puzzle Sekrup",
         "Rencanakan langkah, lepaskan sekrup, dan taklukkan tantangan mekanis."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Bola Basket Kosmik",
+      "Sentil bola ke ring sambil menjelajah dari Bumi ke luar angkasa. Taklukkan gravitasi, mode Klasik dan Tanpa Akhir, kapsul harian, dan misi."
+    ],
+    "rocket-raid": [
         "Balapan Tempur",
         "Nyalakan nitro, tembakkan roket, dan melesat menuju garis finis."
       ]
@@ -313,7 +341,11 @@ window.MERRY_STATIC_TRANSLATIONS = {
         "Головоломка с винтами",
         "Планируйте ходы, освобождайте винты и решайте механические задачи."
       ],
-      "rocket-raid": [
+      "hoopnaut": [
+      "Космический баскетбол",
+      "Отправляй мяч в кольца от Земли до космоса. Побеждай гравитацию в классическом и бесконечном режимах, открывай ежедневные капсулы и выполняй задания."
+    ],
+    "rocket-raid": [
         "Боевые гонки",
         "Включайте нитро, запускайте ракеты и мчитесь к финишу сквозь взрывы."
       ]
