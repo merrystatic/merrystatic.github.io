@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Merry Static · Şeffaflık</title>
-<meta name="description" content="Merry Static oyunlarının toplam geliri, oynanma ve reklam gösterimi. Her gün otomatik güncellenir.">
+<meta name="description" content="Merry Static oyunlarının toplam geliri ve oynanma sayısı. Her gün otomatik güncellenir.">
 <link rel="icon" type="image/webp" href="../assets/studio-logo.webp">
 <style>
 body{margin:0;background:#fbfaf7;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#111827}
@@ -16,7 +16,7 @@ header{display:flex;flex-direction:column;gap:14px}
 h1{margin:0;font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-.02em;max-width:760px}
 .lead{margin:0;font-size:17px;line-height:1.6;color:#374151;max-width:680px}
 .muted{font-size:13px;color:#4b5563}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .card{background:#fff;border:1px solid #e7e5e4;border-radius:16px;padding:24px}
 .kpi .l{font-size:14px;color:#4b5563}.kpi .num{font-size:44px;font-weight:700;margin-top:8px}
 section{display:flex;flex-direction:column;gap:16px}section h2{margin:0;font-size:24px}
@@ -33,7 +33,7 @@ section{display:flex;flex-direction:column;gap:16px}section h2{margin:0;font-siz
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
 .live{background:#dbeafe;color:#1e3a8a}.review{background:#fef3c7;color:#78350f}.beta{background:#e0e7ff;color:#3730a3}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border-top:1px solid #f0efed;padding-top:12px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border-top:1px solid #f0efed;padding-top:12px}
 .nums .k{font-size:12px;color:#4b5563}.nums .x{font-weight:700;white-space:nowrap}
 footer{border-top:1px solid #e7e5e4;padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:1.6;color:#4b5563}
 [hidden]{display:none!important}
@@ -45,14 +45,13 @@ footer{border-top:1px solid #e7e5e4;padding-top:20px;display:flex;flex-direction
   <header>
     <div style="display:flex;align-items:center;gap:12px"><div class="logo brand">MS</div><a class="brand" href="../" style="font-weight:600;font-size:18px;color:#111827;text-decoration:none">Merry Static</a></div>
     <h1>Küçük bir oyun stüdyosu ne kadar kazanıyor? Açıkça buradan izleyin.</h1>
-    <p class="lead">Merry Static oyunlarından gelen toplam gelir, oynanma ve reklam gösterimi. Rakamlar her gün otomatik güncellenir.</p>
+    <p class="lead">Merry Static oyunlarının toplam geliri ve kaç kez oynandığı. Rakamlar her gün otomatik güncellenir.</p>
     <div class="muted" id="updated">Yükleniyor…</div>
   </header>
 
   <div class="kpis" id="ozet" hidden>
     <div class="card kpi"><div class="l">Toplam gelir</div><div class="num" id="k-gelir">–</div><div class="muted" id="k-gelir-ay"></div></div>
     <div class="card kpi"><div class="l">Oynanma</div><div class="num" id="k-oyn">–</div><div class="muted" id="k-oyn-ay"></div></div>
-    <div class="card kpi"><div class="l">Reklam gösterimi</div><div class="num" id="k-gos">–</div><div class="muted" id="k-gos-ay"></div></div>
   </div>
 
   <section id="aylik" hidden>
@@ -72,8 +71,7 @@ footer{border-top:1px solid #e7e5e4;padding-top:20px;display:flex;flex-direction
   </section>
 
   <footer>
-    <div>Gelir: Google AdMob, App Store, Y8 ve GameDistribution toplamı; dolar gelirleri o günün TCMB kuruyla TL'ye çevrilir. Y8 ve GameDistribution rakamları panel ekran görüntülerinden işlenir, birkaç gün gecikebilir.</div>
-    <div>Reklam ağlarının şartları gereği eCPM, tıklama oranı gibi performans oranları paylaşılmaz.</div>
+    <div>Gelir, tüm mağaza ve oyun sitelerinden gelen toplamdır; dolar gelirleri TL'ye çevrilir. Bazı rakamlar birkaç gün gecikmeli güncellenir.</div>
     <div><a href="../">merrystatic.github.io</a></div>
   </footer>
 </main>
@@ -99,7 +97,6 @@ footer{border-top:1px solid #e7e5e4;padding-top:20px;display:flex;flex-direction
       var a = s.ozet.tum_zamanlar, m = s.ozet.bu_ay;
       set("k-gelir", tl(a.gelir)); set("k-gelir-ay", "Başlangıçtan bu yana · bu ay " + tl(m.gelir));
       set("k-oyn", num(a.oynanma)); set("k-oyn-ay", "Bu ay " + num(m.oynanma));
-      set("k-gos", num(a.gosterim)); set("k-gos-ay", "Bu ay " + num(m.gosterim));
       document.getElementById("ozet").hidden = false;
     }
     if (s.aylik && s.aylik.length) {
@@ -131,7 +128,7 @@ footer{border-top:1px solid #e7e5e4;padding-top:20px;display:flex;flex-direction
         (g.platformlar || []).forEach(function (p) { chips.appendChild(el("span", "chip " + p.durum, p.platform + (STATUS[p.durum] || ""))); });
         c.appendChild(chips);
         var ns = el("div", "nums");
-        [["Gelir", tl(g.gelir)], ["Oynanma", num(g.oynanma)], ["Gösterim", num(g.gosterim)]].forEach(function (kv) {
+        [["Gelir", tl(g.gelir)], ["Oynanma", num(g.oynanma)]].forEach(function (kv) {
           var w = el("div"); w.appendChild(el("div", "k", kv[0])); w.appendChild(el("div", "x", kv[1])); ns.appendChild(w);
         });
         c.appendChild(ns); gl.appendChild(c);
