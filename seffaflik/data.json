@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-19T12:22:55+03:00",
+ "currency": "TRY",
+ "sections": {
+  "gelistirme": [
+   {
+    "ad": "Chill Sort",
+    "asama": "Yayında",
+    "yuzde": 100
+   },
+   {
+    "ad": "BlockBop",
+    "asama": "Yayında",
+    "yuzde": 100
+   },
+   {
+    "ad": "Hoopnaut",
+    "asama": "Test",
+    "yuzde": null
+   },
+   {
+    "ad": "Mirrolux",
+    "asama": "Mağaza incelemesi",
+    "yuzde": null
+   }
+  ]
+ },
+ "gelir_yakinda": true
+}

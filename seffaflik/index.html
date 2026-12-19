@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merry Static · Şeffaflık</title>
+<meta name="description" content="Merry Static oyunlarının toplam geliri ve oynanma sayısı. Her gün otomatik güncellenir.">
+<link rel="icon" type="image/webp" href="../assets/studio-logo.webp">
+<style>
+body{margin:0;background:#fbfaf7;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#111827}
+a{color:#3730a3}a:hover{color:#1e1b4b}
+h1,h2,.num,.brand{font-family:"Space Grotesk",Inter,system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:56px 28px 64px;display:flex;flex-direction:column;gap:48px}
+header{display:flex;flex-direction:column;gap:14px}
+.logo{width:40px;height:40px;border-radius:10px;background:#4f46e5;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+h1{margin:0;font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-.02em;max-width:760px}
+.lead{margin:0;font-size:17px;line-height:1.6;color:#374151;max-width:680px}
+.muted{font-size:13px;color:#4b5563}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e7e5e4;border-radius:16px;padding:24px}
+.kpi .l{font-size:14px;color:#4b5563}.kpi .num{font-size:44px;font-weight:700;margin-top:8px}
+section{display:flex;flex-direction:column;gap:16px}section h2{margin:0;font-size:24px}
+.chart{display:flex;align-items:flex-end;gap:16px;height:180px;border-bottom:1px solid #d6d3d1}
+.chart>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.chart .v{font-size:13px;font-weight:600;color:#1f2937;white-space:nowrap}
+.chart .b{width:100%;max-width:72px;background:#4f46e5;border-radius:6px 6px 0 0}
+.labels{display:flex;gap:16px;margin-top:8px}.labels div{flex:1;text-align:center;font-size:13px;color:#4b5563}
+.dev{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr) 150px;gap:16px;align-items:center}
+.track{height:10px;border-radius:5px;background:#ece9e4;overflow:hidden}.track div{height:100%;background:#4f46e5;border-radius:5px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.game{display:flex;flex-direction:column;gap:12px;padding:20px}
+.game .ad{font-weight:600;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.live{background:#dbeafe;color:#1e3a8a}.review{background:#fef3c7;color:#78350f}.beta{background:#e0e7ff;color:#3730a3}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border-top:1px solid #f0efed;padding-top:12px}
+.nums .k{font-size:12px;color:#4b5563}.nums .x{font-weight:700;white-space:nowrap}
+footer{border-top:1px solid #e7e5e4;padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:1.6;color:#4b5563}
+[hidden]{display:none!important}
+@media (max-width:560px){.dev{grid-template-columns:1fr;gap:6px}.chart{gap:6px}.labels{gap:6px}.chart .v{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div style="display:flex;align-items:center;gap:12px"><div class="logo brand">MS</div><a class="brand" href="../" style="font-weight:600;font-size:18px;color:#111827;text-decoration:none">Merry Static</a></div>
+    <h1>Küçük bir oyun stüdyosu ne kadar kazanıyor? Açıkça buradan izleyin.</h1>
+    <p class="lead">Merry Static oyunlarının toplam geliri ve kaç kez oynandığı. Rakamlar her gün otomatik güncellenir.</p>
+    <div class="muted" id="updated">Yükleniyor…</div>
+  </header>
+
+  <div class="kpis" id="ozet" hidden>
+    <div class="card kpi"><div class="l">Toplam gelir</div><div class="num" id="k-gelir">–</div><div class="muted" id="k-gelir-ay"></div></div>
+    <div class="card kpi"><div class="l">Oynanma</div><div class="num" id="k-oyn">–</div><div class="muted" id="k-oyn-ay"></div></div>
+  </div>
+
+  <section id="aylik" hidden>
+    <h2>Aylık gelir (₺)</h2>
+    <div class="card"><div class="chart" id="chart" role="img" aria-label="Aylık gelir grafiği"></div><div class="labels" id="chart-labels"></div></div>
+  </section>
+
+  <section id="gelistirme" hidden>
+    <h2>Geliştirme durumu</h2>
+    <div class="card" style="display:flex;flex-direction:column;gap:16px"><div id="dev-list" style="display:flex;flex-direction:column;gap:16px"></div>
+      <div class="muted" style="font-size:12px">Tasarım → Yapım → Test → Mağaza incelemesi → Yayında</div></div>
+  </section>
+
+  <section id="oyunlar" hidden>
+    <h2>Oyunlar</h2>
+    <div class="games" id="game-list"></div>
+  </section>
+
+  <footer>
+    <div>Gelir, tüm mağaza ve oyun sitelerinden gelen toplamdır; dolar gelirleri TL'ye çevrilir. Bazı rakamlar birkaç gün gecikmeli güncellenir.</div>
+    <div><a href="../">merrystatic.github.io</a></div>
+  </footer>
+</main>
+<script>
+(function () {
+  var MONTHS = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+  var STATUS = { live: "", beta: " testte", review: " yakında" };
+  function tl(v) { return Number(v || 0).toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " ₺"; }
+  function num(v) { return Number(v || 0).toLocaleString("tr-TR"); }
+  function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
+  function set(id, text) { document.getElementById(id).textContent = text; }
+
+  fetch("data.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(function (d) {
+    var s = d.sections || {};
+    var u = new Date(d.updated_at);
+    set("updated", "Son güncelleme: " + u.getDate() + " " + MONTHS[u.getMonth()] + " " + u.getFullYear() + ", " +
+      String(u.getHours()).padStart(2, "0") + ":" + String(u.getMinutes()).padStart(2, "0"));
+
+    if (s.ozet) {
+      var a = s.ozet.tum_zamanlar, m = s.ozet.bu_ay;
+      set("k-gelir", tl(a.gelir)); set("k-gelir-ay", "Başlangıçtan bu yana · bu ay " + tl(m.gelir));
+      set("k-oyn", num(a.oynanma)); set("k-oyn-ay", "Bu ay " + num(m.oynanma));
+      document.getElementById("ozet").hidden = false;
+    }
+    if (s.aylik && s.aylik.length) {
+      var max = Math.max.apply(null, s.aylik.map(function (x) { return x.gelir; }).concat([0.01]));
+      var chart = document.getElementById("chart"), labels = document.getElementById("chart-labels");
+      s.aylik.forEach(function (x) {
+        var col = el("div"); col.appendChild(el("div", "v", tl(x.gelir).replace(" ₺", "")));
+        var b = el("div", "b"); b.style.height = Math.round(x.gelir / max * 140) + "px"; col.appendChild(b);
+        chart.appendChild(col); labels.appendChild(el("div", null, x.label));
+      });
+      document.getElementById("aylik").hidden = false;
+    }
+    if (s.gelistirme && s.gelistirme.length) {
+      var list = document.getElementById("dev-list");
+      s.gelistirme.forEach(function (g) {
+        var row = el("div", "dev"); row.appendChild(el("div", null, g.ad)).style.fontWeight = "600";
+        var tr = el("div", "track"), f = el("div"); f.style.width = (g.yuzde == null ? 0 : g.yuzde) + "%"; tr.appendChild(f); row.appendChild(tr);
+        var t = el("div", "muted"); t.style.whiteSpace = "nowrap";
+        if (g.yuzde != null) { var b = el("b", null, "%" + g.yuzde); b.style.color = "#111827"; t.appendChild(b); t.appendChild(document.createTextNode(" · ")); }
+        t.appendChild(document.createTextNode(g.asama)); row.appendChild(t); list.appendChild(row);
+      });
+      document.getElementById("gelistirme").hidden = false;
+    }
+    if (s.oyunlar && s.oyunlar.length) {
+      var gl = document.getElementById("game-list");
+      s.oyunlar.forEach(function (g) {
+        var c = el("div", "card game"); c.appendChild(el("div", "ad brand", g.ad));
+        var chips = el("div", "chips");
+        (g.platformlar || []).forEach(function (p) { chips.appendChild(el("span", "chip " + p.durum, p.platform + (STATUS[p.durum] || ""))); });
+        c.appendChild(chips);
+        var ns = el("div", "nums");
+        [["Gelir", tl(g.gelir)], ["Oynanma", num(g.oynanma)]].forEach(function (kv) {
+          var w = el("div"); w.appendChild(el("div", "k", kv[0])); w.appendChild(el("div", "x", kv[1])); ns.appendChild(w);
+        });
+        c.appendChild(ns); gl.appendChild(c);
+      });
+      document.getElementById("oyunlar").hidden = false;
+    }
+    if (!s.ozet && !s.aylik && !s.gelistirme && !s.oyunlar) set("updated", "Şu an paylaşılan bölüm yok.");
+    else if (!s.ozet && !s.oyunlar && d.gelir_yakinda) document.getElementById("updated").textContent += " · Gelir rakamları yakında burada.";
+  }).catch(function () { set("updated", "Veri henüz yayınlanmadı."); });
+})();
+</script>
+</body>
+</html>
