@@ -4,7 +4,7 @@
    adsTest   : true iken Google'ın deneme (sahte) reklamları gösterilir, para kazanılmaz.
                H5 Games Ads onayı gelince false yapılır. */
 window.MS_PLAY_CONFIG = {
-  ga4: "",
+  ga4: "G-7GKEDBEWGD",
   adsClient: "",
   adsTest: true
 };
