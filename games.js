@@ -2,6 +2,7 @@
    Yeni oyun eklemek için listedeki nesneyi kopyalayın.
    status: "live" veya "soon"
    googlePlay ve appStore: yayımlanınca tam bağlantıyı girin; yoksa "" bırakın.
+   web: sitede tarayıcıda oynanan sürümün yolu ("play/<oyun>/"); yoksa "" bırakın.
    Logo: assets/ klasörüne yeni dosya koyup image değerini değiştirin.
 */
 window.MERRY_STATIC_GAMES = [
@@ -17,7 +18,8 @@ window.MERRY_STATIC_GAMES = [
     appStore: "",
     itch: "https://merry-static-games-studio.itch.io/chill-sort",
     gameJolt: "https://gamejolt.com/games/chill-sort/1125254",
-    y8: "https://y8.com/games/chill_sort"
+    y8: "https://y8.com/games/chill_sort",
+    web: "play/chill-sort/"
   },
   {
     id: "rocket-raid",
@@ -35,11 +37,12 @@ window.MERRY_STATIC_GAMES = [
     name: "HOOPNAUT",
     subtitle: "Cosmic Basketball Adventure",
     image: "assets/hoopnaut.webp",
-    status: "soon",
+    status: "live",
     description: "Flick the ball through gravity-defying hoops, travel from Earth to space, and master daily cosmic challenges.",
     tags: ["Arcade", "Basketball", "Space"],
     googlePlay: "",
-    appStore: ""
+    appStore: "",
+    web: "play/hoopnaut/"
   },
   {
     id: "blockbop",
@@ -52,18 +55,20 @@ window.MERRY_STATIC_GAMES = [
     googlePlay: "https://play.google.com/store/apps/details?id=com.merrystatic.tessera",
     appStore: "",
     itch: "https://merry-static-games-studio.itch.io/blockbop",
-    gameJolt: "https://gamejolt.com/games/blockbop/1128516"
+    gameJolt: "https://gamejolt.com/games/blockbop/1128516",
+    web: "play/blockbop/"
   },
   {
     id: "mirrolux",
     name: "Mirrolux",
     subtitle: "Mirror & Laser Puzzle",
     image: "assets/mirrolux.webp",
-    status: "soon",
+    status: "live",
     description: "Bend beams through clever reflections and illuminate the path to victory.",
     tags: ["Logic", "Light"],
     googlePlay: "",
-    appStore: ""
+    appStore: "",
+    web: "play/mirrolux/"
   },
   {
     id: "unlokk",

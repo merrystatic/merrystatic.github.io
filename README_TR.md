@@ -17,3 +17,10 @@ Yeni oyun için `games.js` içine bir kayıt ekle ve logoyu `assets/` klasörün
 Varsayılan dil Türkçedir, kullanıcı dil seçimini cihazında saklar.
 
 Not: GitHub Pages kaynakları herkese açık yayımlanır; özel veri, API anahtarı veya parolalar yüklemeyin.
+
+## Tarayıcıda oynanan oyunlar (play/)
+- `play/<oyun>/index.html` oyun sayfası, `play/<oyun>/game/` oyunun web dosyaları.
+- Yeni sürüm koymak için: `python3 tools/build_play.py chill-sort <chill-sort-ios/www yolu>` ya da `python3 tools/build_play.py blockbop <tessera/www yolu>`.
+- Oyun kartındaki "Tarayıcıda oyna" düğmesi `games.js` içindeki `web` alanından gelir.
+- `play/config.js`: `ga4` (G-...), `adsClient` (ca-pub-...), `adsTest`. Boşken sayım ve reklam kapalıdır, oyunlar reklamsız çalışır.
+- H5 Games Ads onayı gelince: `adsClient` yaz, önce `adsTest: true` ile dene, sonra `false` yap ve köke `ads.txt` ekle.
