@@ -4,6 +4,8 @@
 Kullanım:
   python3 tools/build_play.py chill-sort  /yol/chill-sort-ios/www
   python3 tools/build_play.py blockbop    /yol/tessera/www
+  python3 tools/build_play.py hoopnaut    /yol/hoopnaut/index.html
+  python3 tools/build_play.py mirrolux    /yol/mirrolux-web-generic/index.html   (Mirrolux genel web derlemesi)
 
 Ne yapar:
   play/<oyun>/game/  -> oyunun web dosyaları (portal SDK'ları kapatılır) + reklam/ayar betikleri
@@ -21,6 +23,28 @@ GAMES = {
         # tarayıcıda olmayan Cordova dosyası istenmesin (404)
         "patches": [('<script src="cordova.js"></script>\n', "")],
     },
+    "hoopnaut": {
+        "name": "HOOPNAUT",
+        "icon": "hoopnaut.webp",
+        "googlePlay": "",
+        # Y8 SDK'sı yerine sitenin H5 reklam köprüsü; sıralamada Y8 girişi anlatılmasın
+        "patches": [
+            ("const sc=document.createElement('script');sc.async=true;sc.src='https://cdn.y8.com/minimal-sdk/2-0/y8.min.js';\n sc.onload=function(){if(window.y8&&window.y8.emitReadyEvent)window.y8.emitReadyEvent()};\n document.head.appendChild(sc);",
+             "window.__msSiteAds=function(showAd){sdk={showAd:showAd};adsReady()};"),
+            ("(gs!=='x'?'<span class=hn-lbsrc>'", "(LB_PLAT==='w'&&gs==='x'?'':gs!=='x'?'<span class=hn-lbsrc>'"),
+            ("LB_PLAT==='w'?'Sonsuz modda tek uçuşta en çok basket. Haftalık sıralama her pazartesi sıfırlanır. Telefon ve tarayıcı oyuncuları aynı listede: Y8 hesabınla girersen Y8 adın görünür, girmezsen sana bir pilot numarası verilir.':", ""),
+        ],
+    },
+    "mirrolux": {
+        "name": "Mirrolux",
+        "icon": "mirrolux.webp",
+        "googlePlay": "",
+        # genel (portalsız) derleme: Y8 SDK'sı yok; reklamlar sitenin H5 köprüsüne bağlanır
+        "patches": [
+            ("  if(!Y8_APP_ID||!Y8_GAME_ID)return;\n  let sdk=null;",
+             "  let sdk=null;\n  window.__msSiteAds=function(showAd){sdk={showAd:showAd};adsReady()};\n  if(!Y8_APP_ID||!Y8_GAME_ID)return;"),
+        ],
+    },
     "blockbop": {
         "name": "BlockBop",
         "icon": "blockbop.webp",
@@ -35,6 +59,8 @@ INJECT = (
     '<script src="../../ms-h5ads.js"></script>\n'
     '<script src="../../adapters/{id}.js"></script>\n'
 )
+
+STORE = '  <a class="ms-store" href="{url}" target="_blank" rel="noopener noreferrer" data-t="store">Google Play ↗</a>'
 
 WRAPPER = """<!doctype html>
 <html lang="tr">
@@ -53,7 +79,7 @@ WRAPPER = """<!doctype html>
 <header class="ms-bar">
   <a class="ms-back" href="../../#games" data-t="back">← Oyunlar</a>
   <strong class="ms-title">{name}</strong>
-  <a class="ms-store" href="{googlePlay}" target="_blank" rel="noopener noreferrer" data-t="store">Google Play ↗</a>
+{store}
 </header>
 <main class="ms-stage">
   <iframe id="game" class="ms-game" src="game/index.html" title="{name}" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
@@ -64,13 +90,13 @@ WRAPPER = """<!doctype html>
   var l = "tr"; try {{ l = localStorage.getItem("merry-static-language") || "tr"; }} catch (e) {{}}
   var w = T[l] || T.en; document.documentElement.lang = l;
   document.querySelector('[data-t="back"]').textContent = w[0];
-  document.querySelector('[data-t="store"]').textContent = w[1];
+  var st = document.querySelector('[data-t="store"]'); if (st) st.textContent = w[1];
   if (window.msTrack) msTrack("game_open", {{ game_id: "{id}", game_name: "{name}" }});
   window.addEventListener("message", function (e) {{
     if (e.origin !== location.origin || !e.data || e.data.ms !== "ad") return;
     if (window.msTrack) msTrack("game_ad", {{ game_id: "{id}", ad_kind: String(e.data.kind), ad_status: String(e.data.status) }});
   }});
-  document.querySelector(".ms-store").addEventListener("click", function () {{ if (window.msTrack) msTrack("store_click", {{ game_id: "{id}", store: "google_play" }}); }});
+  if (st) st.addEventListener("click", function () {{ if (window.msTrack) msTrack("store_click", {{ game_id: "{id}", store: "google_play" }}); }});
   document.getElementById("game").focus();
 }})();
 </script>
@@ -88,7 +114,11 @@ def main():
     game = out / "game"
     if game.exists():
         shutil.rmtree(game)
-    shutil.copytree(src, game)
+    if src.is_file():
+        game.mkdir(parents=True)
+        shutil.copyfile(src, game / "index.html")
+    else:
+        shutil.copytree(src, game)
     html_path = game / "index.html"
     html = html_path.read_text(encoding="utf-8")
     for a, b in g["patches"]:
@@ -98,7 +128,7 @@ def main():
     i = html.rfind("</body>")
     html = html[:i] + INJECT.format(id=gid) + html[i:]
     html_path.write_text(html, encoding="utf-8")
-    (out / "index.html").write_text(WRAPPER.format(id=gid, name=g["name"], icon=g["icon"], googlePlay=g["googlePlay"]), encoding="utf-8")
+    (out / "index.html").write_text(WRAPPER.format(id=gid, name=g["name"], icon=g["icon"], store=STORE.format(url=g["googlePlay"]) if g["googlePlay"] else '  <span class="ms-store-gap"></span>'), encoding="utf-8")
     print("tamam:", out.relative_to(ROOT), sum(1 for _ in game.rglob("*") if _.is_file()), "dosya")
 
 

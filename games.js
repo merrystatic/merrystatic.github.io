@@ -37,11 +37,12 @@ window.MERRY_STATIC_GAMES = [
     name: "HOOPNAUT",
     subtitle: "Cosmic Basketball Adventure",
     image: "assets/hoopnaut.webp",
-    status: "soon",
+    status: "live",
     description: "Flick the ball through gravity-defying hoops, travel from Earth to space, and master daily cosmic challenges.",
     tags: ["Arcade", "Basketball", "Space"],
     googlePlay: "",
-    appStore: ""
+    appStore: "",
+    web: "play/hoopnaut/"
   },
   {
     id: "blockbop",
@@ -62,11 +63,12 @@ window.MERRY_STATIC_GAMES = [
     name: "Mirrolux",
     subtitle: "Mirror & Laser Puzzle",
     image: "assets/mirrolux.webp",
-    status: "soon",
+    status: "live",
     description: "Bend beams through clever reflections and illuminate the path to victory.",
     tags: ["Logic", "Light"],
     googlePlay: "",
-    appStore: ""
+    appStore: "",
+    web: "play/mirrolux/"
   },
   {
     id: "unlokk",

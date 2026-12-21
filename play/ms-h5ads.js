@@ -6,6 +6,7 @@
      MSH5.whenReady(fn)              -> hazır olunca fn çalışır
      MSH5.reward(ad, cb)             -> ödüllü reklam; cb(izlendiMi, durum)
      MSH5.inter(ad, cb)              -> bölüm arası reklam; cb(durum)
+     MSH5.raw(adBreakNesnesi)        -> oyunun kendi hazırladığı adBreak çağrısı
    Reklam başlarken "msh5:pause", bitince "msh5:resume" olayı gönderilir (oyun sesi kesilsin diye). */
 (function () {
   "use strict";
@@ -35,6 +36,12 @@
           adBreakDone: function (info) { fin((info && info.breakStatus) || "other"); }
         });
       } catch (e) { fin("error"); }
+    },
+    /* Oyunun kendi reklam kodu adBreak biçiminde çağırıyorsa (Hoopnaut, Mirrolux): olduğu gibi iletir, sonucu sayar */
+    raw: function (o) {
+      var d = o && o.adBreakDone;
+      o.adBreakDone = function (info) { tell(o.type, (info && info.breakStatus) || "other"); if (d) d(info); };
+      window.adBreak(o);
     },
     inter: function (name, cb) {
       var done = false;

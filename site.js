@@ -33,7 +33,7 @@
   const platformActions=(game,group="game")=>{
     const links=availablePlatforms(game), wording=platformCopy[lang]||platformCopy.en;
     const web=group==="game"&&/^play\/[a-z0-9-]+\/$/.test(game.web||"")?'<a class="play-web-btn" href="'+escapeHtml(game.web)+'" data-game="'+escapeHtml(game.id)+'"><span aria-hidden="true">▶</span> '+escapeHtml(wording.play||platformCopy.en.play)+'</a>':"";
-    if(!links.length)return '<span class="platform-unreleased">'+escapeHtml(wording.soon)+'</span>';
+    if(!links.length)return web||'<span class="platform-unreleased">'+escapeHtml(wording.soon)+'</span>';
     const primary=links.slice(0,2).map(p=>platformButton(game,p)).join("");
     const secondary=links.slice(2);
     const more=secondary.length?'<details class="platform-more"><summary aria-label="'+escapeHtml(wording.other)+'">'+escapeHtml(wording.other)+' <span aria-hidden="true">＋</span></summary><div class="platform-more-panel">'+secondary.map(p=>platformButton(game,p)).join("")+'</div></details>':"";
@@ -535,8 +535,8 @@
     const wording=platformCopy[lang]||platformCopy.en;
     document.getElementById("rate-description").textContent=wording.rateIntro;
     const rateCard=(g)=>'<article class="rate-product"><div class="rate-product-info"><img class="rate-icon" src="'+escapeHtml(g.image)+'" alt="" loading="lazy"/><div class="rate-product-name"><strong>'+escapeHtml(g.name)+'</strong><span>'+escapeHtml(g.status==="live"?wording.published:wording.upcoming)+'</span></div></div><div class="rate-platforms">'+platformActions(g,"rate")+'</div></article>';
-    const released=live.map(rateCard).join("");
-    const unreleased=[...soon,...apps].map(g=>rateCard({...g,status:"soon"})).join("");
+    const released=live.filter(g=>availablePlatforms(g).length).map(rateCard).join("");
+    const unreleased=[...live.filter(g=>!availablePlatforms(g).length),...soon,...apps].map(g=>rateCard({...g,status:"soon"})).join("");
     document.getElementById("rate-list").innerHTML='<div class="rate-list-head"><span class="rate-section-dot"></span>'+escapeHtml(wording.released)+'</div><div class="rate-products">'+released+'</div><div class="rate-list-head rate-upcoming-head"><span class="rate-section-dot"></span>'+escapeHtml(wording.upcoming)+'</div><div class="rate-products rate-products-soon">'+unreleased+'</div><div class="rate-follow"><div><strong>'+escapeHtml(wording.follow)+'</strong><p>'+escapeHtml(wording.followDesc)+'</p></div><div class="rate-follow-links"><a href="https://www.youtube.com/channel/UCn2BWX-E-0_g5EwpcqCkIXA" target="_blank" rel="noopener noreferrer">▶ YouTube ↗</a><a href="https://www.instagram.com/merrystaticgamesstudio/" target="_blank" rel="noopener noreferrer">◎ Instagram ↗</a></div></div>';
   }
   menuBtn.addEventListener("click",()=>{const opened=!menu.classList.contains("is-open");menu.classList.toggle("is-open",opened);menuBtn.setAttribute("aria-expanded",String(opened));});

@@ -8,6 +8,8 @@
   var st = document.createElement("style");
   st.textContent = "#tabPack{display:none!important}";
   document.head.appendChild(st);
+  /* "reklam ve satın alma var" notu tarayıcı sürümüne uymuyor (satın alma yok): gösterilmez */
+  try { showNote = function (key, cb) { if (typeof cb === "function") cb(); }; } catch (e) {}
   try {
     var openShop0 = openShop;
     openShop = function () { if (shopTab === "pack") shopTab = "ball"; return openShop0.apply(this, arguments); };
