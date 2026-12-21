@@ -1,0 +1,35 @@
+{
+  "_aciklama": "testMode true iken Google'in TEST reklamlari gosterilir. Yayin oncesi testMode=false yap ve kendi AdMob kimliklerini yaz.",
+  "testMode": false,
+  "admob": {
+    "android": {
+      "appId": "ca-app-pub-7539709231971473~5616285490",
+      "rewarded": "ca-app-pub-7539709231971473/1154296304",
+      "interstitial": "ca-app-pub-7539709231971473/1557620985"
+    },
+    "ios": {
+      "appId": "ca-app-pub-7539709231971473~5863130255",
+      "rewarded": "ca-app-pub-7539709231971473/5666534185",
+      "interstitial": "ca-app-pub-7539709231971473/5628160680"
+    }
+  },
+  "revenuecat": {
+    "android": "",
+    "ios": ""
+  },
+  "storeUrl": {
+    "android": "https://play.google.com/store/apps/details?id=com.merrystatic.tessera",
+    "ios": "https://apps.apple.com/app/id6839201435?action=write-review"
+  },
+  "_ios_not": "ios.storeUrl: uygulama yayinlaninca https://apps.apple.com/app/idNUMARA?action=write-review yaz; bos birakirsan Bizi puanla gizlenir.",
+  "firebase": {
+    "apiKey": "AIzaSyAU1tP0kVEScyoHhGO689Jc05ZrZC_GqIs",
+    "projectId": "blockbop-371f2"
+  },
+  "playGames": {
+    "_not": "Google Play Oyunlari (yalniz Android): Play Console > Play Games Services > Yapilandirma'daki sayisal Proje/Uygulama kimligi. Bos birakilirsa Play adi ozelligi kapali kalir, oyun rastgele adla calisir.",
+    "android": {
+      "appId": "487941775660"
+    }
+  }
+}

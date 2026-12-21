@@ -1,0 +1,8 @@
+html,body{margin:0;height:100%;background:#0d1832;color:#fff;font-family:'Outfit','DM Sans',system-ui,-apple-system,sans-serif;overflow:hidden}
+.ms-bar{height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;padding-top:env(safe-area-inset-top,0px);background:linear-gradient(130deg,#12264d,#151743 72%,#2d215c);border-bottom:1px solid #28365c;box-sizing:content-box}
+.ms-back,.ms-store{color:#d3ff97;text-decoration:none;font-weight:800;font-size:13px;white-space:nowrap}
+.ms-store{color:#142036;background:#c4ff25;border-radius:10px;padding:8px 11px;font-size:12px}
+.ms-title{font-weight:900;font-size:16px;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ms-stage{height:calc(100% - 52px - env(safe-area-inset-top,0px));display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#2d215c,#0d1832 70%)}
+.ms-game{display:block;border:0;background:#000;height:100%;width:min(100vw,calc((100dvh - 52px) * 0.5625));box-shadow:0 0 40px #0008}
+@media (max-width:600px){.ms-game{width:100vw}.ms-store{font-size:11px;padding:7px 9px}}

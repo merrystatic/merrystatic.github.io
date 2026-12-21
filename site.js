@@ -19,24 +19,25 @@
     {field:"y8",label:"Y8",theme:"y8",icon:'<img class="platform-y8-logo" src="assets/y8-logo.png" alt="" aria-hidden="true" width="25" height="18" />'}
   ];
   const platformCopy={
-    tr:{other:"Diğer Platformlar",soon:"Henüz yayınlanmadı",published:"Yayında",released:"Yayındaki oyunlar",upcoming:"Geliştirme aşamasında",rateIntro:"Oyunlarımızı oynadığın platformda değerlendirebilir, yorumlarınla gelişimimize destek olabilirsin.",follow:"Bizi Takip Et!",followDesc:"Yeni oyun ve güncellemelerden haberdar ol."},
-    en:{other:"Other Platforms",soon:"Not released yet",published:"Available",released:"Released games",upcoming:"In development",rateIntro:"Find our games on your favorite platforms and support us with your feedback.",follow:"Follow Us!",followDesc:"Discover new games and updates."},
-    fr:{other:"Autres plateformes",soon:"Pas encore publié",published:"Disponible",released:"Jeux disponibles",upcoming:"En développement",rateIntro:"Découvrez nos jeux et soutenez-nous avec vos avis.",follow:"Suivez-nous !",followDesc:"Nouveautés et mises à jour."},
-    de:{other:"Weitere Plattformen",soon:"Noch nicht veröffentlicht",published:"Verfügbar",released:"Veröffentlichte Spiele",upcoming:"In Entwicklung",rateIntro:"Entdecke unsere Spiele und unterstütze uns mit deinem Feedback.",follow:"Folge uns!",followDesc:"Neue Spiele und Updates."},
-    es:{other:"Otras plataformas",soon:"Aún no publicado",published:"Disponible",released:"Juegos publicados",upcoming:"En desarrollo",rateIntro:"Descubre nuestros juegos y apóyanos con tus reseñas.",follow:"¡Síguenos!",followDesc:"Nuevos juegos y novedades."},
-    pt:{other:"Outras plataformas",soon:"Ainda não lançado",published:"Disponível",released:"Jogos lançados",upcoming:"Em desenvolvimento",rateIntro:"Conheça nossos jogos e nos apoie com seus comentários.",follow:"Siga-nos!",followDesc:"Novos jogos e atualizações."},
-    id:{other:"Platform Lainnya",soon:"Belum dirilis",published:"Tersedia",released:"Game yang dirilis",upcoming:"Dalam pengembangan",rateIntro:"Temukan game kami dan dukung kami dengan ulasan Anda.",follow:"Ikuti Kami!",followDesc:"Game baru dan pembaruan."},
-    ru:{other:"Другие платформы",soon:"Ещё не выпущено",published:"Доступно",released:"Выпущенные игры",upcoming:"В разработке",rateIntro:"Играйте на удобной платформе и поддержите нас отзывом.",follow:"Подписывайтесь!",followDesc:"Новые игры и обновления."}
+    tr:{play:"Tarayıcıda oyna",other:"Diğer Platformlar",soon:"Henüz yayınlanmadı",published:"Yayında",released:"Yayındaki oyunlar",upcoming:"Geliştirme aşamasında",rateIntro:"Oyunlarımızı oynadığın platformda değerlendirebilir, yorumlarınla gelişimimize destek olabilirsin.",follow:"Bizi Takip Et!",followDesc:"Yeni oyun ve güncellemelerden haberdar ol."},
+    en:{play:"Play in browser",other:"Other Platforms",soon:"Not released yet",published:"Available",released:"Released games",upcoming:"In development",rateIntro:"Find our games on your favorite platforms and support us with your feedback.",follow:"Follow Us!",followDesc:"Discover new games and updates."},
+    fr:{play:"Jouer dans le navigateur",other:"Autres plateformes",soon:"Pas encore publié",published:"Disponible",released:"Jeux disponibles",upcoming:"En développement",rateIntro:"Découvrez nos jeux et soutenez-nous avec vos avis.",follow:"Suivez-nous !",followDesc:"Nouveautés et mises à jour."},
+    de:{play:"Im Browser spielen",other:"Weitere Plattformen",soon:"Noch nicht veröffentlicht",published:"Verfügbar",released:"Veröffentlichte Spiele",upcoming:"In Entwicklung",rateIntro:"Entdecke unsere Spiele und unterstütze uns mit deinem Feedback.",follow:"Folge uns!",followDesc:"Neue Spiele und Updates."},
+    es:{play:"Jugar en el navegador",other:"Otras plataformas",soon:"Aún no publicado",published:"Disponible",released:"Juegos publicados",upcoming:"En desarrollo",rateIntro:"Descubre nuestros juegos y apóyanos con tus reseñas.",follow:"¡Síguenos!",followDesc:"Nuevos juegos y novedades."},
+    pt:{play:"Jogar no navegador",other:"Outras plataformas",soon:"Ainda não lançado",published:"Disponível",released:"Jogos lançados",upcoming:"Em desenvolvimento",rateIntro:"Conheça nossos jogos e nos apoie com seus comentários.",follow:"Siga-nos!",followDesc:"Novos jogos e atualizações."},
+    id:{play:"Main di browser",other:"Platform Lainnya",soon:"Belum dirilis",published:"Tersedia",released:"Game yang dirilis",upcoming:"Dalam pengembangan",rateIntro:"Temukan game kami dan dukung kami dengan ulasan Anda.",follow:"Ikuti Kami!",followDesc:"Game baru dan pembaruan."},
+    ru:{play:"Играть в браузере",other:"Другие платформы",soon:"Ещё не выпущено",published:"Доступно",released:"Выпущенные игры",upcoming:"В разработке",rateIntro:"Играйте на удобной платформе и поддержите нас отзывом.",follow:"Подписывайтесь!",followDesc:"Новые игры и обновления."}
   };
   const availablePlatforms=(game)=>platformCatalog.filter(p=>safeLink(game[p.field]));
   const platformButton=(game,p)=>'<a class="platform-btn platform-'+p.theme+'" href="'+escapeHtml(game[p.field])+'" target="_blank" rel="noopener noreferrer" aria-label="'+escapeHtml(game.name+' — '+p.label)+'"><span class="platform-icon">'+p.icon+'</span><span class="platform-name">'+escapeHtml(p.label)+'</span><span class="platform-arrow" aria-hidden="true">↗</span></a>';
   const platformActions=(game,group="game")=>{
     const links=availablePlatforms(game), wording=platformCopy[lang]||platformCopy.en;
+    const web=group==="game"&&/^play\/[a-z0-9-]+\/$/.test(game.web||"")?'<a class="play-web-btn" href="'+escapeHtml(game.web)+'" data-game="'+escapeHtml(game.id)+'"><span aria-hidden="true">▶</span> '+escapeHtml(wording.play||platformCopy.en.play)+'</a>':"";
     if(!links.length)return '<span class="platform-unreleased">'+escapeHtml(wording.soon)+'</span>';
     const primary=links.slice(0,2).map(p=>platformButton(game,p)).join("");
     const secondary=links.slice(2);
     const more=secondary.length?'<details class="platform-more"><summary aria-label="'+escapeHtml(wording.other)+'">'+escapeHtml(wording.other)+' <span aria-hidden="true">＋</span></summary><div class="platform-more-panel">'+secondary.map(p=>platformButton(game,p)).join("")+'</div></details>':"";
-    return '<div class="platform-actions platform-actions-'+group+'">'+primary+more+'</div>';
+    return web+'<div class="platform-actions platform-actions-'+group+'">'+primary+more+'</div>';
   };
 
   const navLabels={
@@ -652,6 +653,7 @@
       render();
     }
   });
+  document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest(".play-web-btn");if(a&&window.msTrack)window.msTrack("play_click",{game_id:a.getAttribute("data-game")||""});});
   document.getElementById("year").textContent=new Date().getFullYear();
   render();
   showPage();
