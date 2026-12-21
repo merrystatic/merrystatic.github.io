@@ -55,8 +55,8 @@ GAMES = {
 }
 
 INJECT = (
-    '<script src="../../config.js"></script>\n'
-    '<script src="../../ms-h5ads.js"></script>\n'
+    '<script src="../../config.js?v=ads-20261221"></script>\n'
+    '<script src="../../ms-h5ads.js?v=ads-20261221"></script>\n'
     '<script src="../../adapters/{id}.js"></script>\n'
 )
 
@@ -68,11 +68,12 @@ WRAPPER = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#12264d">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7539709231971473" crossorigin="anonymous"></script>
 <title>{name} | Play in browser | MERRY STATIC</title>
 <meta name="description" content="Play {name} free in your browser. A Merry Static game.">
 <link rel="icon" type="image/webp" href="../../assets/{icon}">
 <link rel="stylesheet" href="../play.css">
-<script src="../config.js"></script>
+<script src="../config.js?v=ads-20261221"></script>
 <script src="../../analytics.js"></script>
 </head>
 <body>

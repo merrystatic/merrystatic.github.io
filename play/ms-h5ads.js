@@ -56,7 +56,7 @@
       } catch (e) { fin("error"); }
     }
   };
-  if (!/^ca-pub-\d{10,20}$/.test(client)) return;
+  if (C.adsOn !== true || !/^ca-pub-\d{10,20}$/.test(client)) return;
   var s = document.createElement("script");
   s.async = true; s.crossOrigin = "anonymous";
   s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + client;
