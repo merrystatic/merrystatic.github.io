@@ -1,30 +1,180 @@
 {
  "schema": 1,
- "updated_at": "2026-12-19T12:22:55+03:00",
+ "updated_at": "2026-12-22T16:05:53+03:00",
  "currency": "TRY",
  "sections": {
+  "ozet": {
+   "tum_zamanlar": {
+    "gelir": 152.14,
+    "oynanma": 791
+   },
+   "bu_ay": {
+    "gelir": 73.09,
+    "oynanma": 671
+   }
+  },
+  "haftalik": [
+   {
+    "bas": "2026-11-09",
+    "gelir": 2.47,
+    "oynanma": 0
+   },
+   {
+    "bas": "2026-11-16",
+    "gelir": 43.39,
+    "oynanma": 0
+   },
+   {
+    "bas": "2026-11-23",
+    "gelir": 29.79,
+    "oynanma": 103
+   },
+   {
+    "bas": "2026-11-30",
+    "gelir": 17.12,
+    "oynanma": 133
+   },
+   {
+    "bas": "2026-12-07",
+    "gelir": 27.53,
+    "oynanma": 185
+   },
+   {
+    "bas": "2026-12-14",
+    "gelir": 29.76,
+    "oynanma": 328
+   },
+   {
+    "bas": "2026-12-21",
+    "gelir": 2.06,
+    "oynanma": 42
+   }
+  ],
+  "oyunlar": [
+   {
+    "id": "chill-sort",
+    "ad": "Chill Sort",
+    "platformlar": [
+     {
+      "platform": "Google Play",
+      "durum": "live"
+     },
+     {
+      "platform": "App Store",
+      "durum": "review"
+     },
+     {
+      "platform": "Y8",
+      "durum": "live"
+     },
+     {
+      "platform": "itch.io",
+      "durum": "live"
+     },
+     {
+      "platform": "Game Jolt",
+      "durum": "live"
+     }
+    ],
+    "gelir": 148.37,
+    "oynanma": 636
+   },
+   {
+    "id": "blockbop",
+    "ad": "BlockBop",
+    "platformlar": [
+     {
+      "platform": "Google Play",
+      "durum": "live"
+     },
+     {
+      "platform": "App Store",
+      "durum": "review"
+     },
+     {
+      "platform": "itch.io",
+      "durum": "live"
+     },
+     {
+      "platform": "Game Jolt",
+      "durum": "live"
+     }
+    ],
+    "gelir": 3.77,
+    "oynanma": 19
+   },
+   {
+    "id": "hoopnaut",
+    "ad": "Hoopnaut",
+    "platformlar": [
+     {
+      "platform": "Google Play",
+      "durum": "beta"
+     },
+     {
+      "platform": "App Store",
+      "durum": "review"
+     },
+     {
+      "platform": "Y8",
+      "durum": "review"
+     },
+     {
+      "platform": "GameDistribution",
+      "durum": "review"
+     }
+    ],
+    "gelir": 0.0,
+    "oynanma": 132
+   },
+   {
+    "id": "mirrolux",
+    "ad": "Mirrolux",
+    "platformlar": [
+     {
+      "platform": "Y8",
+      "durum": "review"
+     },
+     {
+      "platform": "GameDistribution",
+      "durum": "review"
+     }
+    ],
+    "gelir": 0.0,
+    "oynanma": 4
+   }
+  ],
   "gelistirme": [
    {
+    "id": "chill-sort",
     "ad": "Chill Sort",
     "asama": "Yayında",
     "yuzde": 100
    },
    {
+    "id": "blockbop",
     "ad": "BlockBop",
     "asama": "Yayında",
     "yuzde": 100
    },
    {
+    "id": "hoopnaut",
     "ad": "Hoopnaut",
     "asama": "Test",
     "yuzde": null
    },
    {
+    "id": "mirrolux",
     "ad": "Mirrolux",
     "asama": "Mağaza incelemesi",
     "yuzde": null
+   },
+   {
+    "id": "rocket-raid",
+    "ad": "Rocket Raid",
+    "asama": "Yapım",
+    "yuzde": null
    }
   ]
- },
- "gelir_yakinda": true
+ }
 }
