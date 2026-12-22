@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12264d">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7539709231971473" crossorigin="anonymous"></script>
+<title>HOOPNAUT | Play in browser | MERRY STATIC</title>
+<meta name="description" content="Play HOOPNAUT free in your browser. A Merry Static game.">
+<link rel="icon" type="image/webp" href="../../assets/hoopnaut.webp">
+<link rel="stylesheet" href="../play.css">
+<script src="../config.js?v=ads-20261221"></script>
+<script src="../../analytics.js"></script>
+</head>
+<body>
+<header class="ms-bar">
+  <a class="ms-back" href="../../#games" data-t="back">← Oyunlar</a>
+  <strong class="ms-title">HOOPNAUT</strong>
+  <span class="ms-store-gap"></span>
+</header>
+<main class="ms-stage">
+  <iframe id="game" class="ms-game" src="game/index.html" title="HOOPNAUT" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
+</main>
+<script>
+(function () {
+  var T = { tr: ["← Oyunlar", "Google Play'de indir ↗"], en: ["← Games", "Get it on Google Play ↗"], fr: ["← Jeux", "Google Play ↗"], de: ["← Spiele", "Google Play ↗"], es: ["← Juegos", "Google Play ↗"], pt: ["← Jogos", "Google Play ↗"], id: ["← Game", "Google Play ↗"], ru: ["← Игры", "Google Play ↗"] };
+  var l = "tr"; try { l = localStorage.getItem("merry-static-language") || "tr"; } catch (e) {}
+  var w = T[l] || T.en; document.documentElement.lang = l;
+  document.querySelector('[data-t="back"]').textContent = w[0];
+  var st = document.querySelector('[data-t="store"]'); if (st) st.textContent = w[1];
+  if (window.msTrack) msTrack("game_open", { game_id: "hoopnaut", game_name: "HOOPNAUT" });
+  window.addEventListener("message", function (e) {
+    if (e.origin !== location.origin || !e.data || e.data.ms !== "ad") return;
+    if (window.msTrack) msTrack("game_ad", { game_id: "hoopnaut", ad_kind: String(e.data.kind), ad_status: String(e.data.status) });
+  });
+  if (st) st.addEventListener("click", function () { if (window.msTrack) msTrack("store_click", { game_id: "hoopnaut", store: "google_play" }); });
+  document.getElementById("game").focus();
+})();
+</script>
+</body>
+</html>

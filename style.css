@@ -251,3 +251,9 @@ body.is-rate-page .footer-social{display:none}
 
 /* Original Y8 pixel logo supplied by the studio. */
 .platform-btn.platform-y8 .platform-y8-logo{display:inline-block;width:25px;height:18px;object-fit:contain;image-rendering:pixelated;vertical-align:middle;flex:none}
+
+.play-web-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:0 0 9px;padding:12px 14px;border-radius:12px;text-decoration:none;font:900 13px/1.2 'Outfit',sans-serif;color:#142036;background:linear-gradient(110deg,#c4ff25,#e4ff8a);box-shadow:0 8px 20px #b5fe2430;transition:transform .16s,box-shadow .16s}
+.play-web-btn:hover,.play-web-btn:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px #b5fe2440}
+.play-web-btn:focus-visible{outline:2px solid #6684e2;outline-offset:3px}
+.play-web-btn span{font-size:11px}
+@media(max-width:560px){.play-web-btn{font-size:12px;padding:10px 12px;margin-bottom:7px}}
