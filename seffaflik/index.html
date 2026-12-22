@@ -47,7 +47,10 @@ h2 .p{color:var(--pink)}
 .chart-h h3{font:900 20px 'Outfit',sans-serif;letter-spacing:-.02em;margin:0}
 .chart-h span{font-size:12px;color:var(--muted)}
 .bars{position:relative;display:flex;align-items:flex-end;gap:6px;height:190px;padding-top:22px;border-bottom:1px solid #d9d6d0}
-.bar{flex:1;height:100%;display:flex;align-items:flex-end;cursor:default;outline:none;border-radius:6px}
+.bar{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;cursor:default;outline:none;border-radius:6px}
+.bv{display:block;text-align:center;font:800 12px/1 'Outfit',sans-serif;color:var(--ink);margin-bottom:5px;white-space:nowrap}
+.bv.na{font:600 11px/1.15 'DM Sans',sans-serif;color:var(--muted);white-space:normal}
+.bars .bar.na span{background:none;opacity:1;border:1.5px dashed #c9c5bd;border-bottom:0;height:18px!important;box-sizing:border-box}
 .bar span{display:block;width:100%;min-height:2px;border-radius:4px 4px 0 0;background:var(--pink);transition:opacity .15s}
 .plays .bar span{background:var(--plays)}
 .bar.now span{opacity:.4;background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(255,255,255,.55) 4px 7px)}
@@ -66,7 +69,7 @@ h2 .p{color:var(--pink)}
 .yt{background:#e8590c}.ig{background:#7c3aed}
 .legend{display:flex;gap:14px;font-size:12px;color:#3c4456}.legend span{display:flex;align-items:center;gap:6px}
 .sbar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;outline:none;border-radius:6px}
-.sbar i{display:block;width:100%;min-height:0}.sbar i:first-child{border-radius:4px 4px 0 0}
+.sbar i{display:block;width:100%;min-height:0}.sbar .bv{margin-bottom:3px}.sbar i:first-of-type{border-radius:4px 4px 0 0}
 .sbar.now i{opacity:.4;background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(255,255,255,.55) 4px 7px)}
 .bars:hover .sbar i{opacity:.45}.bars .sbar:hover i,.bars .sbar:focus-visible i{opacity:1}
 .sbar:focus-visible{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
@@ -123,7 +126,7 @@ footer a{color:#3d63a6}
 [hidden]{display:none!important}
 @media(max-width:860px){.charts{grid-template-columns:1fr}}
 @media(max-width:600px){.devs{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}}
-@media(max-width:600px){.wrap{width:calc(100% - 28px)}.stats{grid-template-columns:1fr}.hero{padding:44px 0 30px}.srow{grid-template-columns:36px minmax(0,1fr) 84px;gap:10px}.srow .track{grid-column:2/4;grid-row:2}.srow .val{grid-column:3;grid-row:1}.logo{width:36px;height:36px;border-radius:10px}.bars{gap:3px;height:160px}.xlab div:nth-child(even){visibility:hidden}.dev{padding:10px;border-radius:18px}.dev h3{font-size:16px}}
+@media(max-width:600px){.bv{font-size:10px;margin-bottom:3px}.bv.na{font-size:9px}.wrap{width:calc(100% - 28px)}.stats{grid-template-columns:1fr}.hero{padding:44px 0 30px}.srow{grid-template-columns:36px minmax(0,1fr) 84px;gap:10px}.srow .track{grid-column:2/4;grid-row:2}.srow .val{grid-column:3;grid-row:1}.logo{width:36px;height:36px;border-radius:10px}.bars{gap:3px;height:160px}.xlab div:nth-child(even){visibility:hidden}.dev{padding:10px;border-radius:18px}.dev h3{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -232,13 +235,19 @@ footer a{color:#3d63a6}
   }
   function hideTip() { tip.style.opacity = 0; }
 
+  function short(v, money) {
+    var x = Number(v || 0), t = x >= 10 || x === 0 ? Math.round(x).toLocaleString("tr-TR") : x.toLocaleString("tr-TR", { maximumFractionDigits: 1 });
+    return money ? t + " ₺" : t;
+  }
   function bars(id, xid, rows, key, fmt) {
-    var box = document.getElementById(id), xl = document.getElementById(xid);
-    var max = Math.max.apply(null, rows.map(function (r) { return r[key]; }).concat([0.0001]));
+    var box = document.getElementById(id), xl = document.getElementById(xid), money = key === "gelir";
+    var max = Math.max.apply(null, rows.map(function (r) { return r[key] || 0; }).concat([0.0001]));
     rows.forEach(function (r, i) {
-      var label = day(r.bas) + " haftası: " + fmt(r[key]) + (i === rows.length - 1 ? " (sürüyor)" : "");
-      var b = el("div", i === rows.length - 1 ? "bar now" : "bar"); b.setAttribute("role", "listitem"); b.tabIndex = 0; b.setAttribute("aria-label", label);
-      var s = el("span"); s.style.height = Math.max(1, r[key] / max * 100) + "%"; b.appendChild(s);
+      var na = r[key] == null, last = i === rows.length - 1;
+      var label = day(r.bas) + " haftası: " + (na ? "veri yok" : fmt(r[key])) + (last ? " (sürüyor)" : "");
+      var b = el("div", "bar" + (last ? " now" : "") + (na ? " na" : "")); b.setAttribute("role", "listitem"); b.tabIndex = 0; b.setAttribute("aria-label", label);
+      b.appendChild(el("b", na ? "bv na" : "bv", na ? "veri yok" : short(r[key], money)));
+      var s = el("span"); s.style.height = na ? "" : (r[key] / max * 85) + "%"; b.appendChild(s);
       b.addEventListener("mouseenter", function () { showTip(b, label); });
       b.addEventListener("focus", function () { showTip(b, label); });
       b.addEventListener("mouseleave", hideTip); b.addEventListener("blur", hideTip);
@@ -274,7 +283,7 @@ footer a{color:#3d63a6}
       set("k-oyn", num(a.oynanma)); set("k-oyn-ay", num(m.oynanma));
       var full = wk.slice(0, -1);  // süren hafta yarım olduğu için çizgide yok
       spark("sp-gelir", full.map(function (r) { return r.gelir; }), "#ff4169");
-      spark("sp-oyn", full.map(function (r) { return r.oynanma; }), "#baff1a");
+      spark("sp-oyn", full.filter(function (r) { return r.oynanma != null; }).map(function (r) { return r.oynanma; }), "#baff1a");
       document.getElementById("ozet").hidden = false;
     }
     if (wk.length) {
@@ -343,8 +352,9 @@ footer a{color:#3d63a6}
         var last = i === rows.length - 1, tot = r.youtube + r.instagram;
         var label = day(r.bas) + " haftası: " + num(tot) + " izlenme (YouTube " + num(r.youtube) + ", Instagram " + num(r.instagram) + ")" + (last ? " · sürüyor" : "");
         var b = el("div", last ? "sbar now" : "sbar"); b.setAttribute("role", "listitem"); b.tabIndex = 0; b.setAttribute("aria-label", label);
-        var top = el("i", "ig"); top.style.height = (r.instagram / smax * 100) + "%";
-        var bot = el("i", "yt"); bot.style.height = (r.youtube / smax * 100) + "%";
+        b.appendChild(el("b", "bv", short(tot, false)));
+        var top = el("i", "ig"); top.style.height = (r.instagram / smax * 85) + "%";
+        var bot = el("i", "yt"); bot.style.height = (r.youtube / smax * 85) + "%";
         if (!r.instagram) top.style.display = "none";
         b.appendChild(top); b.appendChild(bot);
         b.addEventListener("mouseenter", function () { showTip(b, label); }); b.addEventListener("focus", function () { showTip(b, label); });
