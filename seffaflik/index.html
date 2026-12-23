@@ -58,7 +58,7 @@ h2 .p{color:var(--pink)}
 .bar:focus-visible{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
 .xlab{display:flex;gap:6px;margin-top:8px}.xlab div{flex:1;text-align:center;font-size:11px;color:var(--muted);white-space:nowrap}
 .tip{position:fixed;z-index:10;pointer-events:none;background:var(--ink);color:#fff;font:700 12px 'DM Sans',sans-serif;padding:8px 10px;border-radius:9px;white-space:nowrap;transform:translate(-50%,-115%);opacity:0;transition:opacity .1s}
-.soc{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:stretch}
+.soc{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;align-items:stretch}
 .soc-k .l{font:800 11px 'Outfit',sans-serif;letter-spacing:.14em;color:#6f7789}
 .soc-k .v{font:900 clamp(38px,4.4vw,50px)/1 'Outfit',sans-serif;letter-spacing:-.03em;margin:10px 0 4px}
 .soc-k .sub{font-size:13px;color:var(--muted)}
@@ -75,6 +75,10 @@ h2 .p{color:var(--pink)}
 .sbar:focus-visible{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
 @media(max-width:700px){.soc{grid-template-columns:1fr;gap:18px}.fol{flex-direction:row;flex-wrap:wrap;gap:14px;margin-top:12px}}
 #ch-soc{height:255px}@media(max-width:700px){#ch-soc{height:170px}}
+.stot{margin-top:18px}.stot .l{margin-bottom:6px}
+.strow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 8px;align-items:center;padding:7px 0;border-bottom:1px solid #efece6;font-size:13px;color:#3c4456}
+.strow b{font:800 16px 'Outfit',sans-serif;color:var(--ink);text-align:right}.strow small{grid-column:2/4;font-size:11px;color:var(--muted);margin-top:-3px}
+.strow.sum{border-bottom:0;border-top:2px solid var(--ink);margin-top:2px}.strow.sum b{font-size:20px}
 .aud{margin-top:20px;padding:14px 16px;border-radius:16px;background:#f6f2ff;border:1px solid #e6dcfb}
 .aud .l{font:800 11px 'Outfit',sans-serif;letter-spacing:.14em;color:#5b3fa8}
 .aud ul{list-style:none;margin:8px 0 6px;padding:0;display:flex;flex-direction:column;gap:5px;font-size:14px;color:var(--ink)}
@@ -186,8 +190,8 @@ footer a{color:#3d63a6}
     <div class="kicker">SOSYAL MEDYA</div>
     <h2>Kaç kişi gördü<span class="p">?</span></h2>
     <div class="card soc">
-      <div class="soc-k"><div class="l">SON 7 GÜN İZLENME</div><div class="v" id="k-soc">–</div><div class="sub">YouTube + Instagram</div>
-        <div class="fol" id="fol"></div>
+      <div class="soc-k"><div class="l">SON 7 GÜN İZLENME</div><div class="v" id="k-soc">–</div><div class="sub" id="soc-sub">YouTube + Instagram</div>
+        <div class="stot" id="stot" hidden><div class="l" id="stot-h">TOPLAM İZLENME</div><div id="stot-rows"></div></div>
         <div class="aud" aria-label="Kitlemiz"><div class="l">KİTLEMİZ</div>
           <ul><li>Çoğunluk <b>25–34 yaş</b></li><li>Çoğunluk <b>kadın</b></li><li>En çok <b>Türkiye</b></li></ul>
           <small>YouTube Studio · son 28 gün</small></div></div>
@@ -339,14 +343,19 @@ footer a{color:#3d63a6}
     if (s.sosyal && s.sosyal.haftalik && s.sosyal.haftalik.length) {
       var so = s.sosyal, rows = so.haftalik, box2 = document.getElementById("ch-soc"), xs = document.getElementById("x-soc");
       set("k-soc", num(so.son_7_gun));
-      var NAMES = { youtube: "YouTube", instagram: "Instagram" }, fl = document.getElementById("fol");
-      ["youtube", "instagram"].forEach(function (k) {
-        if (so.takipci && so.takipci[k] != null) {
-          var r = el("div"); r.appendChild(el("i", "sw " + (k === "youtube" ? "yt" : "ig")));
-          r.appendChild(el("b", null, num(so.takipci[k]))); r.appendChild(document.createTextNode(k === "youtube" ? " abone" : " takipçi"));
-          fl.appendChild(r);
-        }
-      });
+      if (so.son_7_aralik) set("soc-sub", day(so.son_7_aralik.bas) + " – " + day(so.son_7_aralik.bit) + " · YouTube + Instagram");
+      if (so.toplam) {
+        var sr = document.getElementById("stot-rows");
+        if (so.toplam_bas && so.son_7_aralik) set("stot-h", "TOPLAM İZLENME · " + (day(so.toplam_bas) + " – " + day(so.son_7_aralik.bit)).toLocaleUpperCase("tr-TR"));
+        [["youtube", "YouTube", "yt", " abone"], ["instagram", "Instagram", "ig", " takipçi"]].forEach(function (p) {
+          var r = el("div", "strow"); r.appendChild(el("i", "sw " + p[2])); r.appendChild(el("span", null, p[1]));
+          r.appendChild(el("b", null, num(so.toplam[p[0]])));
+          if (so.takipci && so.takipci[p[0]] != null) r.appendChild(el("small", null, num(so.takipci[p[0]]) + p[3]));
+          sr.appendChild(r);
+        });
+        var t = el("div", "strow sum"); t.appendChild(el("i")); t.appendChild(el("span", null, "Toplam")); t.appendChild(el("b", null, num(so.toplam.hepsi)));
+        sr.appendChild(t); document.getElementById("stot").hidden = false;
+      }
       var smax = Math.max.apply(null, rows.map(function (r) { return r.youtube + r.instagram; }).concat([0.0001]));
       rows.forEach(function (r, i) {
         var last = i === rows.length - 1, tot = r.youtube + r.instagram;
