@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-23T09:25:45+03:00",
+ "updated_at": "2026-12-23T10:33:19+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
@@ -177,7 +177,17 @@
      "instagram": 633
     }
    ],
-   "son_7_gun": 3995,
+   "son_7_gun": 4661,
+   "son_7_aralik": {
+    "bas": "2026-12-15",
+    "bit": "2026-12-21"
+   },
+   "toplam": {
+    "youtube": 2100,
+    "instagram": 11900,
+    "hepsi": 14000
+   },
+   "toplam_bas": "2026-11-22",
    "takipci": {
     "instagram": 29,
     "youtube": 5
