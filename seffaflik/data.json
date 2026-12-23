@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-22T16:05:53+03:00",
+ "updated_at": "2026-12-23T09:25:45+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
-    "gelir": 152.14,
-    "oynanma": 791
+    "gelir": 152.3,
+    "oynanma": 1158
    },
    "bu_ay": {
-    "gelir": 73.09,
-    "oynanma": 671
+    "gelir": 73.26,
+    "oynanma": 691
    }
   },
   "haftalik": [
@@ -22,12 +22,12 @@
    {
     "bas": "2026-11-16",
     "gelir": 43.39,
-    "oynanma": null
+    "oynanma": 297
    },
    {
     "bas": "2026-11-23",
     "gelir": 29.79,
-    "oynanma": 103
+    "oynanma": 153
    },
    {
     "bas": "2026-11-30",
@@ -46,8 +46,8 @@
    },
    {
     "bas": "2026-12-21",
-    "gelir": 2.06,
-    "oynanma": 42
+    "gelir": 2.23,
+    "oynanma": 62
    }
   ],
   "oyunlar": [
@@ -76,8 +76,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 148.37,
-    "oynanma": 636
+    "gelir": 148.47,
+    "oynanma": 984
    },
    {
     "id": "blockbop",
@@ -100,8 +100,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 3.77,
-    "oynanma": 19
+    "gelir": 3.83,
+    "oynanma": 21
    },
    {
     "id": "hoopnaut",
@@ -125,7 +125,7 @@
      }
     ],
     "gelir": 0.0,
-    "oynanma": 132
+    "oynanma": 149
    },
    {
     "id": "mirrolux",
@@ -144,6 +144,45 @@
     "oynanma": 4
    }
   ],
+  "sosyal": {
+   "haftalik": [
+    {
+     "bas": "2026-11-16",
+     "youtube": 0,
+     "instagram": 325
+    },
+    {
+     "bas": "2026-11-23",
+     "youtube": 535,
+     "instagram": 2272
+    },
+    {
+     "bas": "2026-11-30",
+     "youtube": 624,
+     "instagram": 2272
+    },
+    {
+     "bas": "2026-12-07",
+     "youtube": 624,
+     "instagram": 2272
+    },
+    {
+     "bas": "2026-12-14",
+     "youtube": 284,
+     "instagram": 4125
+    },
+    {
+     "bas": "2026-12-21",
+     "youtube": 32,
+     "instagram": 633
+    }
+   ],
+   "son_7_gun": 3995,
+   "takipci": {
+    "instagram": 29,
+    "youtube": 5
+   }
+  },
   "gelistirme": [
    {
     "id": "chill-sort",
