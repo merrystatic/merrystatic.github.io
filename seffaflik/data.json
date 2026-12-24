@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T09:12:51+03:00",
+ "updated_at": "2026-12-24T09:38:48+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
     "gelir": 152.32,
-    "oynanma": 1213
+    "oynanma": 1217
    },
    "bu_ay": {
     "gelir": 73.28,
-    "oynanma": 746
+    "oynanma": 750
    }
   },
   "haftalik": [
@@ -47,7 +47,7 @@
    {
     "bas": "2026-12-21",
     "gelir": 2.25,
-    "oynanma": 112
+    "oynanma": 116
    }
   ],
   "oyunlar": [
@@ -74,10 +74,14 @@
      {
       "platform": "Game Jolt",
       "durum": "live"
+     },
+     {
+      "platform": "merrystatic.github.io",
+      "durum": "live"
      }
     ],
     "gelir": 148.49,
-    "oynanma": 1004
+    "oynanma": 1006
    },
    {
     "id": "blockbop",
@@ -98,10 +102,14 @@
      {
       "platform": "Game Jolt",
       "durum": "live"
+     },
+     {
+      "platform": "merrystatic.github.io",
+      "durum": "live"
      }
     ],
     "gelir": 3.83,
-    "oynanma": 24
+    "oynanma": 25
    },
    {
     "id": "hoopnaut",
@@ -126,10 +134,14 @@
      {
       "platform": "Playgama",
       "durum": "live"
+     },
+     {
+      "platform": "merrystatic.github.io",
+      "durum": "live"
      }
     ],
     "gelir": 0.0,
-    "oynanma": 177
+    "oynanma": 178
    },
    {
     "id": "mirrolux",
@@ -145,6 +157,10 @@
      },
      {
       "platform": "Playgama",
+      "durum": "live"
+     },
+     {
+      "platform": "merrystatic.github.io",
       "durum": "live"
      }
     ],
@@ -177,23 +193,23 @@
     {
      "bas": "2026-12-14",
      "youtube": 284,
-     "instagram": 4125
+     "instagram": 4673
     },
     {
      "bas": "2026-12-21",
      "youtube": 32,
-     "instagram": 633
+     "instagram": 171
     }
    ],
-   "son_7_gun": 4661,
+   "son_7_gun": 795,
    "son_7_aralik": {
-    "bas": "2026-12-15",
-    "bit": "2026-12-21"
+    "bas": "2026-12-16",
+    "bit": "2026-12-22"
    },
    "toplam": {
     "youtube": 2100,
-    "instagram": 11900,
-    "hepsi": 14000
+    "instagram": 11986,
+    "hepsi": 14086
    },
    "toplam_bas": "2026-11-22",
    "takipci": {
