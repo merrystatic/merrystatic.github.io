@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T03:37:25+03:00",
+ "updated_at": "2026-12-24T09:12:51+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
     "gelir": 152.32,
-    "oynanma": 1192
+    "oynanma": 1213
    },
    "bu_ay": {
     "gelir": 73.28,
-    "oynanma": 725
+    "oynanma": 746
    }
   },
   "haftalik": [
@@ -42,12 +42,12 @@
    {
     "bas": "2026-12-14",
     "gelir": 29.76,
-    "oynanma": 328
+    "oynanma": 334
    },
    {
     "bas": "2026-12-21",
     "gelir": 2.25,
-    "oynanma": 96
+    "oynanma": 112
    }
   ],
   "oyunlar": [
@@ -77,7 +77,7 @@
      }
     ],
     "gelir": 148.49,
-    "oynanma": 992
+    "oynanma": 1004
    },
    {
     "id": "blockbop",
@@ -122,10 +122,14 @@
      {
       "platform": "GameDistribution",
       "durum": "review"
+     },
+     {
+      "platform": "Playgama",
+      "durum": "live"
      }
     ],
     "gelir": 0.0,
-    "oynanma": 172
+    "oynanma": 177
    },
    {
     "id": "mirrolux",
@@ -138,10 +142,14 @@
      {
       "platform": "GameDistribution",
       "durum": "review"
+     },
+     {
+      "platform": "Playgama",
+      "durum": "live"
      }
     ],
     "gelir": 0.0,
-    "oynanma": 4
+    "oynanma": 8
    }
   ],
   "sosyal": {
