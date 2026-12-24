@@ -5,7 +5,7 @@
   const live = data.filter(game=>game.status==="live");
   const soon = data.filter(game=>game.status!=="live");
   const escapeHtml = (value)=>String(value ?? "").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
-  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io|gamejolt\.com|(?:www\.)?y8\.com)\//.test(url||"") ? url : "";
+  const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io|gamejolt\.com|(?:www\.)?y8\.com|playgama\.com)\//.test(url||"") ? url : "";
   const selector = document.getElementById("language");
   let lang = "tr";
   try { const stored=localStorage.getItem("merry-static-language"); if(translations[stored]) lang=stored; } catch (_) {}
@@ -16,7 +16,8 @@
     {field:"appStore",label:"App Store",theme:"apple",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 4 20M15 4l5 16M5 16h14M8 6h8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>'},
     {field:"itch",label:"itch.io",theme:"itch",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h16l2 6v4a3 3 0 0 1-3 3h-1v4H6v-4H5a3 3 0 0 1-3-3v-4Zm2 6v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4h3v4a1 1 0 0 0 2 0v-4ZM9 19h6v-3H9Z"/></svg>'},
     {field:"gameJolt",label:"Game Jolt",theme:"jolt",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 1 5 13h6l-2 10 11-14h-7Z"/></svg>'},
-    {field:"y8",label:"Y8",theme:"y8",icon:'<img class="platform-y8-logo" src="assets/y8-logo.png" alt="" aria-hidden="true" width="25" height="18" />'}
+    {field:"y8",label:"Y8",theme:"y8",icon:'<img class="platform-y8-logo" src="assets/y8-logo.png" alt="" aria-hidden="true" width="25" height="18" />'},
+    {field:"playgama",label:"Playgama",theme:"playgama",icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5.5" fill="currentColor"/><path d="M7 10.2v4.6M4.7 12.5h4.6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="11.2" r="1.3" fill="#fff"/><circle cx="18.3" cy="13.6" r="1.3" fill="#fff"/></svg>'}
   ];
   const platformCopy={
     tr:{play:"Tarayıcıda oyna",other:"Diğer Platformlar",soon:"Henüz yayınlanmadı",published:"Yayında",released:"Yayındaki oyunlar",upcoming:"Geliştirme aşamasında",rateIntro:"Oyunlarımızı oynadığın platformda değerlendirebilir, yorumlarınla gelişimimize destek olabilirsin.",follow:"Bizi Takip Et!",followDesc:"Yeni oyun ve güncellemelerden haberdar ol."},

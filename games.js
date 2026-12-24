@@ -42,6 +42,7 @@ window.MERRY_STATIC_GAMES = [
     tags: ["Arcade", "Basketball", "Space"],
     googlePlay: "",
     appStore: "",
+    playgama: "https://playgama.com/game/weyzi4kyxw2let",
     web: "play/hoopnaut/"
   },
   {
@@ -68,6 +69,7 @@ window.MERRY_STATIC_GAMES = [
     tags: ["Logic", "Light"],
     googlePlay: "",
     appStore: "",
+    playgama: "https://playgama.com/game/s6m34wmzjd4dhw",
     web: "play/mirrolux/"
   },
   {

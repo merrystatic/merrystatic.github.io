@@ -108,6 +108,7 @@
 .platform-btn.platform-apple{color:#fff;background:linear-gradient(120deg,#1c293e,#33445d);border-color:#314357}
 .platform-btn.platform-itch{color:#a22c42;background:linear-gradient(120deg,#fff0ef,#fff8f5);border-color:#ffc1c1}
 .platform-btn.platform-jolt{color:#2d691f;background:linear-gradient(120deg,#efffdf,#f9fff0);border-color:#c8ee9b}
+.platform-btn.platform-playgama{color:#5b2bd1;background:linear-gradient(120deg,#f1ebff,#faf7ff);border-color:#d4c4ff}
 .platform-icon{width:21px;height:21px;display:grid;place-items:center;flex:0 0 auto}
 .platform-icon svg{width:21px;height:21px}
 .platform-arrow{font-size:17px;line-height:1;opacity:.75;margin-left:2px}
