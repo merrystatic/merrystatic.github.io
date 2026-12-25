@@ -69,6 +69,7 @@ window.MERRY_STATIC_GAMES = [
     tags: ["Logic", "Light"],
     googlePlay: "",
     appStore: "",
+    y8: "https://y8.com/games/mirrolux",
     playgama: "https://playgama.com/game/s6m34wmzjd4dhw",
     web: "play/mirrolux/"
   },
