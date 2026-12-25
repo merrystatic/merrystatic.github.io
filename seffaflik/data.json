@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T03:37:07+03:00",
+ "updated_at": "2026-12-25T11:08:18+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
-    "gelir": 153.36,
-    "oynanma": 1241
+    "gelir": 154.39,
+    "oynanma": 1249
    },
    "bu_ay": {
-    "gelir": 74.31,
-    "oynanma": 774
+    "gelir": 75.34,
+    "oynanma": 782
    }
   },
   "haftalik": [
@@ -46,8 +46,8 @@
    },
    {
     "bas": "2026-12-21",
-    "gelir": 3.28,
-    "oynanma": 140
+    "gelir": 4.31,
+    "oynanma": 148
    }
   ],
   "oyunlar": [
@@ -80,8 +80,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 148.49,
-    "oynanma": 1014
+    "gelir": 149.52,
+    "oynanma": 1018
    },
    {
     "id": "blockbop",
@@ -149,7 +149,7 @@
     "platformlar": [
      {
       "platform": "Y8",
-      "durum": "review"
+      "durum": "live"
      },
      {
       "platform": "GameDistribution",
@@ -165,7 +165,7 @@
      }
     ],
     "gelir": 0.0,
-    "oynanma": 8
+    "oynanma": 12
    }
   ],
   "sosyal": {
@@ -239,7 +239,7 @@
    {
     "id": "mirrolux",
     "ad": "Mirrolux",
-    "asama": "Mağaza incelemesi",
+    "asama": "Yayında",
     "yuzde": null
    },
    {
