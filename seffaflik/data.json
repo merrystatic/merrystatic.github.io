@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-26T03:37:29+03:00",
+ "updated_at": "2026-12-26T11:08:32+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
-    "gelir": 154.39,
-    "oynanma": 1268
+    "gelir": 155.96,
+    "oynanma": 1289
    },
    "bu_ay": {
-    "gelir": 75.34,
-    "oynanma": 801
+    "gelir": 76.78,
+    "oynanma": 822
    }
   },
   "haftalik": [
@@ -26,28 +26,28 @@
    },
    {
     "bas": "2026-11-23",
-    "gelir": 29.79,
+    "gelir": 30.98,
     "oynanma": 153
    },
    {
     "bas": "2026-11-30",
-    "gelir": 17.12,
+    "gelir": 18.76,
     "oynanma": 133
    },
    {
     "bas": "2026-12-07",
-    "gelir": 27.53,
+    "gelir": 31.14,
     "oynanma": 185
    },
    {
     "bas": "2026-12-14",
-    "gelir": 29.76,
+    "gelir": 24.4,
     "oynanma": 334
    },
    {
     "bas": "2026-12-21",
-    "gelir": 4.31,
-    "oynanma": 167
+    "gelir": 4.81,
+    "oynanma": 188
    }
   ],
   "oyunlar": [
@@ -80,8 +80,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 149.52,
-    "oynanma": 1022
+    "gelir": 149.55,
+    "oynanma": 1023
    },
    {
     "id": "blockbop",
@@ -141,7 +141,7 @@
      }
     ],
     "gelir": 0.0,
-    "oynanma": 203
+    "oynanma": 208
    },
    {
     "id": "mirrolux",
@@ -164,8 +164,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 0.0,
-    "oynanma": 12
+    "gelir": 1.55,
+    "oynanma": 27
    }
   ],
   "sosyal": {
@@ -198,22 +198,22 @@
     {
      "bas": "2026-12-21",
      "youtube": 112,
-     "instagram": 171
+     "instagram": 3377
     }
    ],
-   "son_7_gun": 860,
+   "son_7_gun": 871,
    "son_7_aralik": {
-    "bas": "2026-12-16",
-    "bit": "2026-12-22"
+    "bas": "2026-12-17",
+    "bit": "2026-12-23"
    },
    "toplam": {
     "youtube": 2308,
-    "instagram": 11986,
-    "hepsi": 14294
+    "instagram": 15192,
+    "hepsi": 17500
    },
    "toplam_bas": "2026-11-22",
    "takipci": {
-    "instagram": 29,
+    "instagram": 30,
     "youtube": 5
    }
   },
