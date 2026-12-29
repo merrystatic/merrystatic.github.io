@@ -37,6 +37,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Uzay Basketbolu",
       "Topu parmağınla ters yönde it, potalara isabet ettir ve Dünya'dan uzaya uzanan bölümlerde yer çekimine meydan oku. Klasik ve Sonsuz modlar, günlük kapsül ve görevler seni bekliyor."
     ],
+    "roots-in-orbit": [
+        "Uzay Serası Macerası",
+        "Kuraklıkla boğuşan Dünya için yola çık; Ay'dan Mars'a su, yaşam ve yeni tohumlar ara, kurduğun seralarla umudu yeşert."
+      ],
     "rocket-raid": [
         "Silahlı Arcade Yarış",
         "Nitroyu ateşle, roketleri fırlat ve patlamalar arasında bitiş çizgisine ilk ulaş."
@@ -81,6 +85,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Cosmic Basketball",
       "Flick the ball into hoops as you rise from Earth into space. Master changing gravity, Classic and Endless modes, daily capsules, and missions."
     ],
+    "roots-in-orbit": [
+        "Space Greenhouse Adventure",
+        "Set out to save a drought-stricken Earth. Search the Moon, Mars, and beyond for water, life, and new seeds, and grow hope in every greenhouse."
+      ],
     "rocket-raid": [
         "Combat Racing",
         "Ignite the nitro, unleash your rockets, and blast through chaos to the finish line."
@@ -125,6 +133,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Basket cosmique",
       "Propulse le ballon dans les paniers de la Terre à l'espace. Défie la gravité avec les modes Classique et Infini, les capsules quotidiennes et les missions."
     ],
+    "roots-in-orbit": [
+        "Aventure de serres spatiales",
+        "Partez au secours d'une Terre asséchée : cherchez l'eau, la vie et de nouvelles graines de la Lune à Mars, et cultivez l'espoir dans vos serres."
+      ],
     "rocket-raid": [
         "Course de combat",
         "Activez le nitro, lancez des roquettes et foncez vers la victoire."
@@ -169,6 +181,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Kosmischer Basketball",
       "Schnippe den Ball durch Körbe von der Erde bis ins All. Meistere wechselnde Schwerkraft, Klassik- und Endlosmodus sowie tägliche Kapseln und Missionen."
     ],
+    "roots-in-orbit": [
+        "Weltraum-Gewächshaus-Abenteuer",
+        "Brich auf, um die dürregeplagte Erde zu retten: Suche vom Mond bis zum Mars nach Wasser, Leben und neuen Samen und lass in deinen Gewächshäusern Hoffnung wachsen."
+      ],
     "rocket-raid": [
         "Kampfrennen",
         "Zünde den Nitro, feuere Raketen ab und kämpfe dich bis zur Ziellinie."
@@ -213,6 +229,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Baloncesto cósmico",
       "Lanza la pelota a las canastas desde la Tierra hasta el espacio. Supera la gravedad con los modos Clásico e Infinito, cápsulas diarias y misiones."
     ],
+    "roots-in-orbit": [
+        "Aventura de invernaderos espaciales",
+        "Parte en ayuda de una Tierra azotada por la sequía: busca agua, vida y nuevas semillas de la Luna a Marte y cultiva esperanza en tus invernaderos."
+      ],
     "rocket-raid": [
         "Carreras de combate",
         "Activa el nitro, dispara cohetes y cruza la meta entre explosiones."
@@ -257,6 +277,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Basquete cósmico",
       "Arremesse a bola nas cestas da Terra ao espaço. Desafie a gravidade nos modos Clássico e Infinito, com cápsulas diárias e missões."
     ],
+    "roots-in-orbit": [
+        "Aventura de estufas espaciais",
+        "Parta para ajudar uma Terra castigada pela seca: procure água, vida e novas sementes da Lua a Marte e cultive esperança nas suas estufas."
+      ],
     "rocket-raid": [
         "Corrida de combate",
         "Ative o nitro, lance foguetes e avance pelas explosões até a vitória."
@@ -301,6 +325,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Bola Basket Kosmik",
       "Sentil bola ke ring sambil menjelajah dari Bumi ke luar angkasa. Taklukkan gravitasi, mode Klasik dan Tanpa Akhir, kapsul harian, dan misi."
     ],
+    "roots-in-orbit": [
+        "Petualangan Rumah Kaca Antariksa",
+        "Berangkatlah demi Bumi yang dilanda kekeringan: cari air, kehidupan, dan benih baru dari Bulan hingga Mars, lalu tumbuhkan harapan di rumah kacamu."
+      ],
     "rocket-raid": [
         "Balapan Tempur",
         "Nyalakan nitro, tembakkan roket, dan melesat menuju garis finis."
@@ -345,6 +373,10 @@ window.MERRY_STATIC_TRANSLATIONS = {
       "Космический баскетбол",
       "Отправляй мяч в кольца от Земли до космоса. Побеждай гравитацию в классическом и бесконечном режимах, открывай ежедневные капсулы и выполняй задания."
     ],
+    "roots-in-orbit": [
+        "Космические теплицы",
+        "Отправляйтесь на помощь Земле, страдающей от засухи: ищите воду, жизнь и новые семена от Луны до Марса и выращивайте надежду в своих теплицах."
+      ],
     "rocket-raid": [
         "Боевые гонки",
         "Включайте нитро, запускайте ракеты и мчитесь к финишу сквозь взрывы."

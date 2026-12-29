@@ -33,6 +33,17 @@ window.MERRY_STATIC_GAMES = [
     appStore: ""
   },
   {
+    id: "roots-in-orbit",
+    name: "Roots in Orbit",
+    subtitle: "Space Greenhouse Adventure",
+    image: "assets/roots-in-orbit.webp",
+    status: "soon",
+    description: "Set out to save a drought-stricken Earth. Search the Moon, Mars, and beyond for water, life, and new seeds, and grow hope in every greenhouse.",
+    tags: ["Adventure", "Space"],
+    googlePlay: "",
+    appStore: ""
+  },
+  {
     id: "hoopnaut",
     name: "HOOPNAUT",
     subtitle: "Cosmic Basketball Adventure",
