@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 GAMES = {
     "chill-sort": {
         "name": "Chill Sort",
-        "icon": "chill-sort.webp",
+        "icon": "chill-sort.webp?v=ates-buz-20261229",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.merrystatic.chillsort",
         # tarayıcıda olmayan Cordova dosyası istenmesin (404)
         "patches": [('<script src="cordova.js"></script>\n', "")],

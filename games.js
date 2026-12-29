@@ -10,7 +10,7 @@ window.MERRY_STATIC_GAMES = [
     id: "chill-sort",
     name: "Chill Sort",
     subtitle: "Ice Ball Puzzle",
-    image: "assets/chill-sort-1024.webp",
+    image: "assets/chill-sort-1024.webp?v=ates-buz-20261229",
     status: "live",
     description: "An icy twist on sorting. Plan each move, master colorful puzzles, and enjoy every satisfying win.",
     tags: ["Puzzle", "Relaxing"],
