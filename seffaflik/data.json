@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-29T03:37:14+03:00",
+ "updated_at": "2026-12-29T09:38:39+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
-    "gelir": 164.93,
-    "oynanma": 1356
+    "gelir": 167.51,
+    "oynanma": 1381
    },
    "bu_ay": {
-    "gelir": 85.74,
-    "oynanma": 889
+    "gelir": 88.32,
+    "oynanma": 914
    }
   },
   "haftalik": [
@@ -46,13 +46,13 @@
    },
    {
     "bas": "2026-12-21",
-    "gelir": 10.97,
-    "oynanma": 230
+    "gelir": 11.83,
+    "oynanma": 239
    },
    {
     "bas": "2026-12-28",
-    "gelir": 2.8,
-    "oynanma": 25
+    "gelir": 4.53,
+    "oynanma": 42
    }
   ],
   "oyunlar": [
@@ -85,8 +85,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 151.31,
-    "oynanma": 1043
+    "gelir": 151.82,
+    "oynanma": 1046
    },
    {
     "id": "blockbop",
@@ -146,7 +146,7 @@
      }
     ],
     "gelir": 0.0,
-    "oynanma": 251
+    "oynanma": 254
    },
    {
     "id": "mirrolux",
@@ -169,8 +169,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 1.55,
-    "oynanma": 27
+    "gelir": 3.61,
+    "oynanma": 46
    }
   ],
   "sosyal": {
@@ -203,7 +203,7 @@
     {
      "bas": "2026-12-21",
      "youtube": 121,
-     "instagram": 3377
+     "instagram": 3480
     },
     {
      "bas": "2026-12-28",
@@ -211,19 +211,19 @@
      "instagram": 0
     }
    ],
-   "son_7_gun": 3689,
+   "son_7_gun": 3652,
    "son_7_aralik": {
-    "bas": "2026-12-19",
-    "bit": "2026-12-25"
+    "bas": "2026-12-20",
+    "bit": "2026-12-26"
    },
    "toplam": {
     "youtube": 2317,
-    "instagram": 15192,
-    "hepsi": 17509
+    "instagram": 15295,
+    "hepsi": 17612
    },
    "toplam_bas": "2026-11-22",
    "takipci": {
-    "instagram": 30,
+    "instagram": 31,
     "youtube": 5
    }
   },
@@ -255,6 +255,12 @@
    {
     "id": "rocket-raid",
     "ad": "Rocket Raid",
+    "asama": "Yapım",
+    "yuzde": null
+   },
+   {
+    "id": "roots-in-orbit",
+    "ad": "Roots in Orbit",
     "asama": "Yapım",
     "yuzde": null
    }
