@@ -228,6 +228,14 @@
         "Parmağını ters yönde iterek basketbol topunu potalara ulaştırdığın uzay macerası. Klasik ve Sonsuz mod, gittikçe azalan yer çekimi, günlük kapsüller, dünya turu, MS ödülleri ve görevler. Playgama'da ve sitemizde yayında."
       ],
       [
+        "Mirrolux",
+        "Aynaları doğru açıya getirip ışığa yön verdiğin ayna ve lazer bulmacamız. Y8, Playgama ve sitemizde yayında."
+      ],
+      [
+        "Roots in Orbit",
+        "Kuraklıkla boğuşan Dünya için Ay'dan Mars'a su, yaşam ve yeni tohumlar aradığın uzay serası maceramız. Geliştirme aşamasında."
+      ],
+      [
         "MS ListCep",
         "Alışveriş listelerini, geçmişini ve birim fiyatlarını kolayca takip etmeye odaklanan mobil uygulamamız. Geliştirme aşamasında."
       ]
@@ -263,6 +271,14 @@
       [
         "HOOPNAUT",
         "A cosmic basketball adventure: flick your ball through hoops from Earth into space. Classic and Endless modes, changing gravity, daily capsules, worlds to explore, MS rewards and missions. Now available on Playgama and on our site."
+      ],
+      [
+        "Mirrolux",
+        "Our mirror and laser puzzle: turn mirrors, bend beams, and light the way. Now available on Y8, Playgama, and our site."
+      ],
+      [
+        "Roots in Orbit",
+        "Our space greenhouse adventure: search from the Moon to Mars for water, life, and new seeds to save a drought-stricken Earth. In development."
       ],
       [
         "MS ListCep",
@@ -302,6 +318,14 @@
         "Une aventure de basket spatial : propulse le ballon dans les paniers de la Terre à l'espace. Modes Classique et Infini, gravité variable, capsules quotidiennes et missions. Disponible sur Playgama et sur notre site."
       ],
       [
+        "Mirrolux",
+        "Notre puzzle de miroirs et de lasers : orientez les miroirs et guidez la lumière. Disponible sur Y8, Playgama et notre site."
+      ],
+      [
+        "Roots in Orbit",
+        "Notre aventure de serres spatiales : cherchez l'eau, la vie et de nouvelles graines de la Lune à Mars pour sauver une Terre asséchée. En développement."
+      ],
+      [
         "MS ListCep",
         "Une liste de courses avec historique et suivi des prix unitaires. En développement."
       ]
@@ -337,6 +361,14 @@
       [
         "HOOPNAUT",
         "Ein Weltraum-Basketballabenteuer mit Körben von der Erde bis ins All. Klassik- und Endlosmodus, wechselnde Schwerkraft, tägliche Kapseln und Missionen. Jetzt auf Playgama und auf unserer Website spielbar."
+      ],
+      [
+        "Mirrolux",
+        "Unser Spiegel- und Laser-Puzzle: Drehe Spiegel und lenke das Licht ans Ziel. Jetzt auf Y8, Playgama und unserer Website spielbar."
+      ],
+      [
+        "Roots in Orbit",
+        "Unser Weltraum-Gewächshaus-Abenteuer: Suche vom Mond bis zum Mars nach Wasser, Leben und neuen Samen für die dürregeplagte Erde. In Entwicklung."
       ],
       [
         "MS ListCep",
@@ -376,6 +408,14 @@
         "Una aventura de baloncesto desde la Tierra hasta el espacio. Modos Clásico e Infinito, gravedad cambiante, cápsulas diarias, recompensas y misiones. Disponible en Playgama y en nuestro sitio."
       ],
       [
+        "Mirrolux",
+        "Nuestro rompecabezas de espejos y láseres: gira los espejos y guía la luz. Disponible en Y8, Playgama y nuestro sitio."
+      ],
+      [
+        "Roots in Orbit",
+        "Nuestra aventura de invernaderos espaciales: busca agua, vida y nuevas semillas de la Luna a Marte para una Tierra azotada por la sequía. En desarrollo."
+      ],
+      [
         "MS ListCep",
         "Lista de compras con historial y seguimiento de precios unitarios. En desarrollo."
       ]
@@ -411,6 +451,14 @@
       [
         "HOOPNAUT",
         "Uma aventura de basquete da Terra ao espaço. Modos Clássico e Infinito, gravidade variável, cápsulas diárias, recompensas e missões. Disponível no Playgama e no nosso site."
+      ],
+      [
+        "Mirrolux",
+        "Nosso quebra-cabeça de espelhos e lasers: gire os espelhos e guie a luz. Disponível no Y8, no Playgama e no nosso site."
+      ],
+      [
+        "Roots in Orbit",
+        "Nossa aventura de estufas espaciais: procure água, vida e novas sementes da Lua a Marte para uma Terra castigada pela seca. Em desenvolvimento."
       ],
       [
         "MS ListCep",
@@ -450,6 +498,14 @@
         "Petualangan bola basket dari Bumi ke luar angkasa. Mode Klasik dan Tanpa Akhir, gravitasi berubah, kapsul harian, hadiah, dan misi. Sudah tersedia di Playgama dan situs kami."
       ],
       [
+        "Mirrolux",
+        "Puzzle cermin dan laser kami: putar cermin dan arahkan cahaya. Sudah tersedia di Y8, Playgama, dan situs kami."
+      ],
+      [
+        "Roots in Orbit",
+        "Petualangan rumah kaca antariksa kami: cari air, kehidupan, dan benih baru dari Bulan hingga Mars demi Bumi yang dilanda kekeringan. Dalam pengembangan."
+      ],
+      [
         "MS ListCep",
         "Daftar belanja dengan riwayat dan catatan harga satuan. Dalam pengembangan."
       ]
@@ -485,6 +541,14 @@
       [
         "HOOPNAUT",
         "Космический баскетбол от Земли до далёких планет. Классический и бесконечный режимы, меняющаяся гравитация, ежедневные капсулы, награды и задания. Уже доступно на Playgama и на нашем сайте."
+      ],
+      [
+        "Mirrolux",
+        "Наша головоломка с зеркалами и лазерами: поворачивайте зеркала и направляйте свет. Уже доступно на Y8, Playgama и на нашем сайте."
+      ],
+      [
+        "Roots in Orbit",
+        "Наше приключение о космических теплицах: ищите воду, жизнь и новые семена от Луны до Марса ради Земли, страдающей от засухи. В разработке."
       ],
       [
         "MS ListCep",
