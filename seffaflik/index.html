@@ -12,7 +12,8 @@
 <style>
 :root{--ink:#0d1832;--muted:#5f687a;--bg:#fbfaf6;--pink:#ff4169;--lime:#baff1a;--orange:#ff8b31;--plays:#3552d8;--border:#e8e5e0}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;overflow-x:hidden}
+html{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,-apple-system,sans-serif;position:relative;overflow-x:hidden;overflow-x:clip}
 a{color:inherit}
 .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
 .glow{position:absolute;z-index:-1;pointer-events:none;filter:blur(20px)}
@@ -124,12 +125,14 @@ h2 .p{color:var(--pink)}
 .pill{display:inline-block;font:800 10px 'Outfit',sans-serif;letter-spacing:.06em;border-radius:99px;padding:7px 10px;white-space:nowrap;color:#9c4f23;background:#fff0e0;border:1px solid #ffdcc1}
 .pill.live{color:#2b5a0a;background:#efffd6;border-color:#cdeea3}
 .pct{font:900 18px 'Outfit',sans-serif}
+.dev .about{font-size:14px;line-height:1.65;color:var(--muted);margin:0}
+@media(min-width:601px){.dev.wide{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);grid-template-rows:auto auto auto 1fr;column-gap:20px;align-items:start}.dev.wide>.ph,.dev.wide>img{grid-row:1/5}.dev.wide>:not(.ph):not(img){grid-column:2}}
 .stage-names{font-size:12px;color:var(--muted);margin-top:14px}
 footer{border-top:1px solid var(--border);padding:24px 0 40px;font-size:13px;line-height:1.7;color:var(--muted)}
 footer a{color:#3d63a6}
 [hidden]{display:none!important}
 @media(max-width:860px){.charts{grid-template-columns:1fr}}
-@media(max-width:600px){.devs{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}}
+@media(max-width:600px){.devs{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-items:start}.dev .about{font-size:12.5px;line-height:1.55}}
 @media(max-width:600px){.bv{font-size:10px;margin-bottom:3px}.bv.na{font-size:9px}.wrap{width:calc(100% - 28px)}.stats{grid-template-columns:1fr}.hero{padding:44px 0 30px}.srow{grid-template-columns:36px minmax(0,1fr) 84px;gap:10px}.srow .track{grid-column:2/4;grid-row:2}.srow .val{grid-column:3;grid-row:1}.logo{width:36px;height:36px;border-radius:10px}.bars{gap:3px;height:160px}.xlab div:nth-child(even){visibility:hidden}.dev{padding:10px;border-radius:18px}.dev h3{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -216,6 +219,10 @@ footer a{color:#3d63a6}
 (function () {
   var MONTHS = ["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"];
   var MONTHS_L = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+  // "Neler geliyor" kartlarının altındaki tanıtım metni (oyun kimliği → metin)
+  var ABOUT = {
+    "roots-in-orbit": "Kuraklıkla boğuşan Dünya için yola çıkan bir astronotsun; Ay'dan Mars'a ve daha uzaklara gidip su, yaşam ve yeni tohumlar arıyorsun. Kurduğun her sera, topladığın her hasat Dünya'ya umut olarak dönüyor."
+  };
   var STAGES = ["Tasarım","Yapım","Test","Mağaza incelemesi","Yayında"];
   function tl(v) { return Number(v || 0).toLocaleString("tr-TR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " ₺"; }
   function num(v) { return Number(v || 0).toLocaleString("tr-TR"); }
@@ -383,7 +390,9 @@ footer a{color:#3d63a6}
         var row = el("div", "stage"), live = g.asama === "Yayında";
         row.appendChild(el("span", "pill" + (live ? " live" : ""), live ? "YAYINDA" : g.asama === "Yapım" ? "YAPIM AŞAMASINDA" : g.asama.toLocaleUpperCase("tr-TR")));
         if (g.yuzde != null && !live) row.appendChild(el("span", "pct", "%" + g.yuzde));
-        c.appendChild(row); dl.appendChild(c);
+        c.appendChild(row);
+        if (ABOUT[g.id]) { c.classList.add("wide"); c.appendChild(el("p", "about", ABOUT[g.id])); }
+        dl.appendChild(c);
       });
       document.getElementById("gelistirme").hidden = false;
     }
