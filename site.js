@@ -225,7 +225,7 @@
       ],
       [
         "HOOPNAUT",
-        "Parmağını ters yönde iterek basketbol topunu potalara ulaştırdığın uzay macerası. Klasik ve Sonsuz mod, gittikçe azalan yer çekimi, günlük kapsüller, dünya turu, MS ödülleri ve görevler. Geliştirme aşamasında."
+        "Parmağını ters yönde iterek basketbol topunu potalara ulaştırdığın uzay macerası. Klasik ve Sonsuz mod, gittikçe azalan yer çekimi, günlük kapsüller, dünya turu, MS ödülleri ve görevler. Playgama'da ve sitemizde yayında."
       ],
       [
         "MS ListCep",
@@ -262,7 +262,7 @@
       ],
       [
         "HOOPNAUT",
-        "A cosmic basketball adventure: flick your ball through hoops from Earth into space. Classic and Endless modes, changing gravity, daily capsules, worlds to explore, MS rewards and missions. In development."
+        "A cosmic basketball adventure: flick your ball through hoops from Earth into space. Classic and Endless modes, changing gravity, daily capsules, worlds to explore, MS rewards and missions. Now available on Playgama and on our site."
       ],
       [
         "MS ListCep",
@@ -299,7 +299,7 @@
       ],
       [
         "HOOPNAUT",
-        "Une aventure de basket spatial : propulse le ballon dans les paniers de la Terre à l'espace. Modes Classique et Infini, gravité variable, capsules quotidiennes et missions. En développement."
+        "Une aventure de basket spatial : propulse le ballon dans les paniers de la Terre à l'espace. Modes Classique et Infini, gravité variable, capsules quotidiennes et missions. Disponible sur Playgama et sur notre site."
       ],
       [
         "MS ListCep",
@@ -336,7 +336,7 @@
       ],
       [
         "HOOPNAUT",
-        "Ein Weltraum-Basketballabenteuer mit Körben von der Erde bis ins All. Klassik- und Endlosmodus, wechselnde Schwerkraft, tägliche Kapseln und Missionen. In Entwicklung."
+        "Ein Weltraum-Basketballabenteuer mit Körben von der Erde bis ins All. Klassik- und Endlosmodus, wechselnde Schwerkraft, tägliche Kapseln und Missionen. Jetzt auf Playgama und auf unserer Website spielbar."
       ],
       [
         "MS ListCep",
@@ -373,7 +373,7 @@
       ],
       [
         "HOOPNAUT",
-        "Una aventura de baloncesto desde la Tierra hasta el espacio. Modos Clásico e Infinito, gravedad cambiante, cápsulas diarias, recompensas y misiones. En desarrollo."
+        "Una aventura de baloncesto desde la Tierra hasta el espacio. Modos Clásico e Infinito, gravedad cambiante, cápsulas diarias, recompensas y misiones. Disponible en Playgama y en nuestro sitio."
       ],
       [
         "MS ListCep",
@@ -410,7 +410,7 @@
       ],
       [
         "HOOPNAUT",
-        "Uma aventura de basquete da Terra ao espaço. Modos Clássico e Infinito, gravidade variável, cápsulas diárias, recompensas e missões. Em desenvolvimento."
+        "Uma aventura de basquete da Terra ao espaço. Modos Clássico e Infinito, gravidade variável, cápsulas diárias, recompensas e missões. Disponível no Playgama e no nosso site."
       ],
       [
         "MS ListCep",
@@ -447,7 +447,7 @@
       ],
       [
         "HOOPNAUT",
-        "Petualangan bola basket dari Bumi ke luar angkasa. Mode Klasik dan Tanpa Akhir, gravitasi berubah, kapsul harian, hadiah, dan misi. Dalam pengembangan."
+        "Petualangan bola basket dari Bumi ke luar angkasa. Mode Klasik dan Tanpa Akhir, gravitasi berubah, kapsul harian, hadiah, dan misi. Sudah tersedia di Playgama dan situs kami."
       ],
       [
         "MS ListCep",
@@ -484,7 +484,7 @@
       ],
       [
         "HOOPNAUT",
-        "Космический баскетбол от Земли до далёких планет. Классический и бесконечный режимы, меняющаяся гравитация, ежедневные капсулы, награды и задания. В разработке."
+        "Космический баскетбол от Земли до далёких планет. Классический и бесконечный режимы, меняющаяся гравитация, ежедневные капсулы, награды и задания. Уже доступно на Playgama и на нашем сайте."
       ],
       [
         "MS ListCep",
