@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-29T09:38:39+03:00",
+ "updated_at": "2026-12-29T16:08:22+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
@@ -243,7 +243,7 @@
    {
     "id": "hoopnaut",
     "ad": "Hoopnaut",
-    "asama": "Test",
+    "asama": "Yayında",
     "yuzde": null
    },
    {
