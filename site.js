@@ -7,7 +7,10 @@
   const escapeHtml = (value)=>String(value ?? "").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[ch]));
   const safeLink = (url)=>/^https:\/\/(?:play\.google\.com|apps\.apple\.com|merry-static-games-studio\.itch\.io|gamejolt\.com|(?:www\.)?y8\.com|playgama\.com)\//.test(url||"") ? url : "";
   const selector = document.getElementById("language");
-  let lang = "tr";
+  // Default: the visitor's browser language if we have it, otherwise English
+  // (the text in index.html is English, so crawlers see the same language).
+  let lang = "en";
+  try { const nav=String((navigator.languages&&navigator.languages[0])||navigator.language||"").slice(0,2).toLowerCase(); if(translations[nav]) lang=nav; } catch (_) {}
   try { const stored=localStorage.getItem("merry-static-language"); if(translations[stored]) lang=stored; } catch (_) {}
   selector.value=lang;
   // Platform catalog: only configured live links are displayed. Priority: Google Play, App Store, itch.io, then others.
@@ -41,6 +44,7 @@
     return web+'<div class="platform-actions platform-actions-'+group+'">'+primary+more+'</div>';
   };
 
+  const playIntroTr='<p>Yayındaki dört oyunumuzun hepsi bu sitede, telefonda ya da bilgisayarda, hiçbir şey yüklemeden ve hesap açmadan oynanır. Her oyunun kendi sayfası var: oyunun kendisi ve yanında rehberi; kurallar, kontroller, ilerledikçe neyin değiştiği ve bizden birkaç ipucu. Rehberler şimdilik İngilizce.</p><ul><li><a href="play/chill-sort/"><strong>Chill Sort</strong></a>: renkli topları tüplere sırala, donmuş topları erit, ateş toplarını doğru ana sakla. 200 bölüm.</li><li><a href="play/blockbop/"><strong>BlockBop</strong></a>: her temizlenen sıranın bir nota çaldığı, her oyunun kısa bir şarkıyla bittiği 8x8 blok bulmacası.</li><li><a href="play/hoopnaut/"><strong>Hoopnaut</strong></a>: basketbol topunun yanına dokun, onu gökyüzünden uzayın derinliklerine potalardan geçir. Klasik ve Sonsuz mod.</li><li><a href="play/mirrolux/"><strong>Mirrolux</strong></a>: aynaları döndür ve taşı, tek lazer ışını bombalara değmeden bütün kristallere ulaşsın.</li></ul><p>İlerlemen o cihazdaki tarayıcında saklanır. Oyunları kimin yaptığını merak ediyorsan <a href="about/">stüdyomuzu</a> oku ya da oyunların ne kazandırıp ne harcattığını gösteren <a href="seffaflik/">açık defterimize</a> bak.</p>';
   const navLabels={
     tr:["Hakkımızda","Oyunlar","Uygulamalar","Bizi Puanla","İletişim"],
     en:["About","Games","Apps","Rate Us","Contact"],
@@ -701,10 +705,14 @@
     plainText("#apps-intro",at.intro);
     plainText("#apps-count",at.appSoon);
     document.getElementById("apps-list").innerHTML=apps.map(app=>'<article class="app-showcase"><div class="app-art"><img src="'+escapeHtml(app.image)+'" alt="'+escapeHtml(app.name)+'" loading="lazy" width="256" height="256"></div><div class="app-details"><span class="app-status">✦ '+escapeHtml(at.soon)+'</span><h2>'+escapeHtml(app.name)+'</h2><p class="app-subtitle">'+escapeHtml(at.subtitle)+'</p><p class="app-description">'+escapeHtml(at.description)+'</p><div class="app-chips">'+at.features.map(feature=>'<span>'+escapeHtml(feature)+'</span>').join("")+'</div><p class="app-roadmap">'+escapeHtml(at.future)+'</p><p class="app-slogan">MS ListCep — '+escapeHtml(at.slogan)+'</p></div></article>').join("");
+    const intro=document.getElementById("play-intro-body");
+    if(intro){ if(!intro.dataset.en) intro.dataset.en=intro.innerHTML; intro.innerHTML=(lang==="tr"&&playIntroTr)||intro.dataset.en; }
+    const introTitle=document.getElementById("play-intro-title");
+    if(introTitle){ if(!introTitle.dataset.en) introTitle.dataset.en=introTitle.textContent; introTitle.textContent=lang==="tr"?"Oyunlarımızı tarayıcıda oyna":introTitle.dataset.en; }
     const gameText = g=>t.games?.[g.id] || [g.subtitle,g.description];
     document.getElementById("live-games").innerHTML=live.map(g=>{
       const [subtitle,description]=gameText(g);
-      return `<article class="live-card"><img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.name)}" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>${escapeHtml(t.live)}</span><h3>${escapeHtml(g.name)}</h3><p class="subtitle">${escapeHtml(subtitle)}</p><p class="desc">${escapeHtml(description)}</p><div class="store-buttons">${platformActions(g,"game")}</div></div><span class="corner-orb"></span></article>`;
+      return `<article class="live-card"><img src="${escapeHtml(g.image)}" alt="${escapeHtml(g.name)}" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>${escapeHtml(t.live)}</span><h3>${/^play\/[a-z0-9-]+\/$/.test(g.web||"")?`<a href="${escapeHtml(g.web)}">${escapeHtml(g.name)}</a>`:escapeHtml(g.name)}</h3><p class="subtitle">${escapeHtml(subtitle)}</p><p class="desc">${escapeHtml(description)}</p><div class="store-buttons">${platformActions(g,"game")}</div></div><span class="corner-orb"></span></article>`;
     }).join("");
     document.getElementById("soon-games").innerHTML=soon.map(g=>{
       const [subtitle,description]=gameText(g);

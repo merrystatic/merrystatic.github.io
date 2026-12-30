@@ -24,3 +24,11 @@ Not: GitHub Pages kaynakları herkese açık yayımlanır; özel veri, API anaht
 - Oyun kartındaki "Tarayıcıda oyna" düğmesi `games.js` içindeki `web` alanından gelir.
 - `play/config.js`: `ga4` (G-...), `adsClient` (ca-pub-...), `adsTest`. Boşken sayım ve reklam kapalıdır, oyunlar reklamsız çalışır.
 - H5 Games Ads onayı gelince: `adsClient` yaz, önce `adsTest: true` ile dene, sonra `false` yap ve köke `ads.txt` ekle.
+
+## Oyun sayfaları, Hakkımızda, İletişim (30 Ara 2026, AdSense içerik düzeltmesi)
+- Her oyunun sayfası (play/<oyun>/index.html) oyunu ve yanında İngilizce rehberi taşır. Metni elle değiştirme: tools/game_pages_content.py dosyasını düzelt, sonra `python3 tools/build_game_pages.py` çalıştır. Mağaza açıklamasını kopyalama, her oyuna ayrı yeni metin yaz.
+- Ekran görüntüleri assets/shots/ içinde (oyunların tarayıcı sürümünden alındı).
+- about/ ve contact/ ayrı sayfalar (İngilizce, düz HTML). Ana sayfadaki gizli #about bölümü site.js'teki aboutText'ten gelir; Hakkımızda değişince about/index.html'i de güncelle.
+- index.html'deki oyun kartları JavaScript kapalıyken de görünsün diye HTML'e yazıldı; games.js değişince kartları da güncelle (site.js açılınca zaten yeniden çizer).
+- robots.txt, sitemap.xml, 404.html eklendi. Yeni sayfa eklenince sitemap.xml'e de ekle.
+- Ana sayfanın varsayılan dili artık ziyaretçinin tarayıcı dili; yoksa İngilizce.

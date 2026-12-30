@@ -129,7 +129,12 @@ def main():
     i = html.rfind("</body>")
     html = html[:i] + INJECT.format(id=gid) + html[i:]
     html_path.write_text(html, encoding="utf-8")
-    (out / "index.html").write_text(WRAPPER.format(id=gid, name=g["name"], icon=g["icon"], store=STORE.format(url=g["googlePlay"]) if g["googlePlay"] else '  <span class="ms-store-gap"></span>'), encoding="utf-8")
+    # The page around the game (play/<id>/index.html) holds the game guide and is
+    # built by tools/build_game_pages.py; rebuild it from there, not here.
+    if gid in __import__("build_game_pages").__dict__.get("IDS", ()):
+        __import__("build_game_pages").main()
+    else:
+        (out / "index.html").write_text(WRAPPER.format(id=gid, name=g["name"], icon=g["icon"], store=STORE.format(url=g["googlePlay"]) if g["googlePlay"] else '  <span class="ms-store-gap"></span>'), encoding="utf-8")
     print("tamam:", out.relative_to(ROOT), sum(1 for _ in game.rglob("*") if _.is_file()), "dosya")
 
 
