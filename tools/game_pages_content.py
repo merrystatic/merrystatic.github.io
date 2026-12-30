@@ -9,11 +9,11 @@ GAMES = [
     "name": "Chill Sort",
     "subtitle": "Ice Ball Puzzle",
     "genre": "Puzzle",
-    "desc": "Play Chill Sort free in your browser: a ball sort puzzle with frozen balls, fire balls and locked tubes across 200 levels. How to play, tips and answers.",
+    "desc": "Play Chill Sort free in your browser: a ball sort puzzle with frozen balls, fire balls and locked tubes across 500 levels. How to play, tips and answers.",
     "store": ("Google Play", "https://play.google.com/store/apps/details?id=com.merrystatic.chillsort", "google_play"),
     "also": [("Google Play", "https://play.google.com/store/apps/details?id=com.merrystatic.chillsort"), ("itch.io", "https://merry-static-games-studio.itch.io/chill-sort"), ("Game Jolt", "https://gamejolt.com/games/chill-sort/1125254"), ("Y8", "https://y8.com/games/chill_sort")],
     "shots": [("chill-sort-1.webp", "Chill Sort level 1: three colors of balls in five glass tubes, with Undo, Melt ice and Hint buttons"), ("chill-sort-2.webp", "The first How to play card in Chill Sort")],
-    "facts": [("Genre", "Ball sort puzzle"), ("Levels", "200"), ("Controls", "Tap or click"), ("Languages", "8"), ("Price", "Free")],
+    "facts": [("Genre", "Ball sort puzzle"), ("Levels", "500"), ("Controls", "Tap or click"), ("Languages", "8"), ("Price", "Free")],
     "body": """
 <p class="gp-lead">Chill Sort is a calm color puzzle about glass tubes and colored balls. Your job is simple to say and fun to work out: move the balls until every tube holds one color only. What makes it ours is the ice. Some balls are frozen and hide their color, so every level asks you to plan around what you cannot see yet.</p>
 
@@ -32,7 +32,7 @@ GAMES = [
 <p>Some levels add a locked tube. Complete a tube in the color of the lock and it opens, giving you an extra empty tube to work with.</p>
 
 <h2>Levels and rhythm</h2>
-<p>The game has 200 levels on a level map. Every tenth level is a harder boss level with a bigger reward, and every fifth one is a lighter break so the pace never stays at full pressure for long. Finishing with moves to spare earns more MS, the coin you collect in all Merry Static games.</p>
+<p>The game has 500 levels on a level map. Every tenth level is a harder boss level with a bigger reward, and every fifth one is a lighter break so the pace never stays at full pressure for long. Finishing with moves to spare earns more MS, the coin you collect in all Merry Static games.</p>
 
 <h2>Helpers</h2>
 <ul>
