@@ -1,23 +1,24 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <meta name="theme-color" content="#fbfaf6" />
   <meta name="google-adsense-account" content="ca-pub-7539709231971473" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7539709231971473" crossorigin="anonymous"></script>
-  <meta name="description" content="Merry Static Games Studios — small games, big fun. Discover our mobile games and what's coming next." />
+  <meta name="description" content="Merry Static is an independent game studio. Play Chill Sort, BlockBop, Hoopnaut and Mirrolux free in your browser, read how each game works, and see what we are building next." />
+  <link rel="canonical" href="https://merrystatic.github.io/" />
   <meta property="og:title" content="MERRY STATIC | Small Games. Big Fun." />
   <meta property="og:description" content="Discover colorful, creative mobile games from Merry Static Games Studios." />
   <meta property="og:type" content="website" />
   <title>MERRY STATIC — Games Studios</title>
   <link rel="icon" type="image/webp" href="assets/chill-sort.webp?v=ates-buz-20261229" />
-  <link rel="stylesheet" href="style.css?v=playgama-20261224" />
+  <link rel="stylesheet" href="style.css?v=guide-20261230" />
   <script src="play/config.js?v=ads-20261221"></script>
   <script src="analytics.js?v=kvkk-20261224"></script>
   <script defer src="games.js?v=roots-20261229"></script>
   <script defer src="translations.js?v=roots-20261229"></script>
-  <script defer src="site.js?v=hakkimizda-20261229"></script>
+  <script defer src="site.js?v=guide-20261230"></script>
 </head>
 <body>
   <div class="page-glow glow-a" aria-hidden="true"></div>
@@ -25,21 +26,21 @@
   <header class="topbar wrap">
     <a class="home-mark" href="#top" aria-label="Merry Static home"><span class="mark-spark">✦</span> MERRY STATIC <span class="mark-dot">.</span></a>
     <nav class="studio-nav" id="studio-nav" aria-label="Studio navigation">
-      <a href="#about" data-nav-link="about">Hakkımızda</a>
-      <a href="#games" data-nav-link="games">Oyunlar</a>
-      <a href="#apps" data-nav-link="apps">Uygulamalar</a>
-      <a href="#rate" data-nav-link="rate">Bizi Puanla</a>
-      <a href="#contact" data-nav-link="contact">İletişim</a>
-      <a href="seffaflik/" class="nav-ledger" id="nav-ledger"><i aria-hidden="true"></i><span>Şeffaflık</span></a>
+      <a href="about/" data-nav-link="about">About</a>
+      <a href="#games" data-nav-link="games">Games</a>
+      <a href="#apps" data-nav-link="apps">Apps</a>
+      <a href="#rate" data-nav-link="rate">Rate Us</a>
+      <a href="contact/" data-nav-link="contact">Contact</a>
+      <a href="seffaflik/" class="nav-ledger" id="nav-ledger"><i aria-hidden="true"></i><span>Transparency</span></a>
     </nav>
     <style>.studio-nav a.nav-ledger{display:inline-flex;align-items:center;gap:6px}.nav-ledger i{width:7px;height:7px;border-radius:50%;background:#7bd600;box-shadow:0 0 0 3px #baff1a55;flex:none}</style>
     <script>(function(){var L={tr:"Şeffaflık",en:"Transparency",fr:"Transparence",de:"Transparenz",es:"Transparencia",pt:"Transparência",id:"Transparansi",ru:"Прозрачность"};var h=document.documentElement,a=document.querySelector("#nav-ledger span");function u(){a.textContent=L[h.lang]||L.en;}new MutationObserver(u).observe(h,{attributes:true,attributeFilter:["lang"]});u();})();</script>
-    <button class="studio-menu-btn" id="studio-menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="studio-nav">☰</button>
+    <button class="studio-menu-btn" id="studio-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="studio-nav">☰</button>
     <div class="language-picker">
-      <label class="language-label" for="language">🌐 <span id="language-caption">Dil</span></label>
-      <select class="language-select" id="language" aria-label="Sayfa dili">
-        <option value="tr" selected>🇹🇷 Türkçe</option>
-        <option value="en">🇬🇧 English</option>
+      <label class="language-label" for="language">🌐 <span id="language-caption">Language</span></label>
+      <select class="language-select" id="language" aria-label="Page language">
+        <option value="tr">🇹🇷 Türkçe</option>
+        <option value="en" selected>🇬🇧 English</option>
         <option value="fr">🇫🇷 Français</option>
         <option value="de">🇩🇪 Deutsch</option>
         <option value="es">🇪🇸 Español</option>
@@ -60,15 +61,26 @@
       <div class="tiny-deco deco-one" aria-hidden="true">✳</div><div class="tiny-deco deco-two" aria-hidden="true">✦</div>
     </section>
     <section class="games-section wrap" id="games">
-      <div class="section-heading"><div><span class="section-kicker" data-en="DISCOVER THE FUN" data-tr="EĞLENCEYİ KEŞFET">DISCOVER THE FUN</span><h2 data-en="Our Games<span class='period'>.</span>" data-tr="Oyunlarımız<span class='period'>.</span>">Our Games<span class="period">.</span></h2></div><div class="count" id="game-count">02 LIVE · 04 COMING SOON</div></div>
-      <div id="live-games" class="live-grid" aria-label="Available games"></div>
-      <div class="coming-heading"><div><span class="small-burst">✴</span> <span data-en="COMING SOON" data-tr="YAKINDA">COMING SOON</span></div><div class="coming-line"></div><span class="coming-count" id="soon-count">04 UPCOMING</span></div>
-      <div id="soon-games" class="coming-grid" aria-label="Upcoming games"></div>
+      <div class="section-heading"><div><span class="section-kicker" data-en="DISCOVER THE FUN" data-tr="EĞLENCEYİ KEŞFET">DISCOVER THE FUN</span><h2 data-en="Our Games<span class='period'>.</span>" data-tr="Oyunlarımız<span class='period'>.</span>">Our Games<span class="period">.</span></h2></div><div class="count" id="game-count">04 LIVE · 03 COMING SOON</div></div>
+      <div id="live-games" class="live-grid" aria-label="Available games"><article class="live-card"><img src="assets/chill-sort-1024.webp?v=ates-buz-20261229" alt="Chill Sort" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>AVAILABLE NOW</span><h3><a href="play/chill-sort/">Chill Sort</a></h3><p class="subtitle">Ice Ball Puzzle</p><p class="desc">An icy twist on sorting. Plan each move, master colorful puzzles, and enjoy every satisfying win.</p><div class="store-buttons"><a class="play-web-btn" href="play/chill-sort/" data-game="chill-sort"><span aria-hidden="true">▶</span> Play in browser</a><p class="static-links">Also on: <a href="https://play.google.com/store/apps/details?id=com.merrystatic.chillsort" target="_blank" rel="noopener noreferrer">Google Play</a> · <a href="https://merry-static-games-studio.itch.io/chill-sort" target="_blank" rel="noopener noreferrer">itch.io</a> · <a href="https://gamejolt.com/games/chill-sort/1125254" target="_blank" rel="noopener noreferrer">Game Jolt</a> · <a href="https://y8.com/games/chill_sort" target="_blank" rel="noopener noreferrer">Y8</a></p></div></div><span class="corner-orb"></span></article><article class="live-card"><img src="assets/hoopnaut.webp" alt="HOOPNAUT" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>AVAILABLE NOW</span><h3><a href="play/hoopnaut/">HOOPNAUT</a></h3><p class="subtitle">Cosmic Basketball Adventure</p><p class="desc">Flick the ball through gravity-defying hoops, travel from Earth to space, and master daily cosmic challenges.</p><div class="store-buttons"><a class="play-web-btn" href="play/hoopnaut/" data-game="hoopnaut"><span aria-hidden="true">▶</span> Play in browser</a><p class="static-links">Also on: <a href="https://playgama.com/game/weyzi4kyxw2let" target="_blank" rel="noopener noreferrer">Playgama</a></p></div></div><span class="corner-orb"></span></article><article class="live-card"><img src="assets/blockbop.webp" alt="BlockBop: Song Puzzle" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>AVAILABLE NOW</span><h3><a href="play/blockbop/">BlockBop: Song Puzzle</a></h3><p class="subtitle">Block Puzzle</p><p class="desc">Build clever combos, clear the board, and chase your next high score.</p><div class="store-buttons"><a class="play-web-btn" href="play/blockbop/" data-game="blockbop"><span aria-hidden="true">▶</span> Play in browser</a><p class="static-links">Also on: <a href="https://play.google.com/store/apps/details?id=com.merrystatic.tessera" target="_blank" rel="noopener noreferrer">Google Play</a> · <a href="https://merry-static-games-studio.itch.io/blockbop" target="_blank" rel="noopener noreferrer">itch.io</a> · <a href="https://gamejolt.com/games/blockbop/1128516" target="_blank" rel="noopener noreferrer">Game Jolt</a></p></div></div><span class="corner-orb"></span></article><article class="live-card"><img src="assets/mirrolux.webp" alt="Mirrolux" loading="lazy"/><div class="card-content"><span class="live-pill"><i></i>AVAILABLE NOW</span><h3><a href="play/mirrolux/">Mirrolux</a></h3><p class="subtitle">Mirror &amp; Laser Puzzle</p><p class="desc">Bend beams through clever reflections and illuminate the path to victory.</p><div class="store-buttons"><a class="play-web-btn" href="play/mirrolux/" data-game="mirrolux"><span aria-hidden="true">▶</span> Play in browser</a><p class="static-links">Also on: <a href="https://y8.com/games/mirrolux" target="_blank" rel="noopener noreferrer">Y8</a> · <a href="https://playgama.com/game/s6m34wmzjd4dhw" target="_blank" rel="noopener noreferrer">Playgama</a></p></div></div><span class="corner-orb"></span></article></div>
+      <div class="coming-heading"><div><span class="small-burst">✴</span> <span data-en="COMING SOON" data-tr="YAKINDA">COMING SOON</span></div><div class="coming-line"></div><span class="coming-count" id="soon-count">03 UPCOMING</span></div>
+      <div id="soon-games" class="coming-grid" aria-label="Upcoming games"><article class="coming-card"><img src="assets/rocket-raid-1024.webp" alt="ROCKET RAID" loading="lazy"/><div class="coming-meta"><div><h3>ROCKET RAID</h3><p class="subtitle">Combat Racing</p></div><span class="soon-pill">✦ COMING SOON</span></div><p class="desc">Floor the nitro, launch rockets, and fight for the finish line in explosive races.</p></article><article class="coming-card"><img src="assets/roots-in-orbit.webp" alt="Roots in Orbit" loading="lazy"/><div class="coming-meta"><div><h3>Roots in Orbit</h3><p class="subtitle">Space Greenhouse Adventure</p></div><span class="soon-pill">✦ COMING SOON</span></div><p class="desc">Set out to save a drought-stricken Earth. Search the Moon, Mars, and beyond for water, life, and new seeds, and grow hope in every greenhouse.</p></article><article class="coming-card"><img src="assets/unlokk.webp" alt="Unlokk" loading="lazy"/><div class="coming-meta"><div><h3>Unlokk</h3><p class="subtitle">Screw Puzzle</p></div><span class="soon-pill">✦ COMING SOON</span></div><p class="desc">Think ahead, free every screw, and unlock the next mechanical challenge.</p></article></div>
     </section>
     <section class="studio-note wrap"><div class="note-icon">✳</div><div><h2 data-en="More worlds are on the way." data-tr="Yeni dünyalar yolda.">More worlds are on the way.</h2><p data-en="We're always building something new. Check back for future releases." data-tr="Sürekli yeni oyunlar geliştiriyoruz. Gelecek yayınlar için bizi takip et.">We're always building something new. Check back for future releases.</p></div><div class="note-arrows" aria-hidden="true">↗↗</div></section>
+    <section class="play-intro wrap" aria-labelledby="play-intro-title">
+      <h2 id="play-intro-title">Play our games in your browser</h2>
+      <div id="play-intro-body"><p>All four of our released games run right here on this site, on a phone or a computer, with nothing to install and no account. Each game has its own page with the game itself and a guide next to it: the rules, the controls, what changes as you go further and a few tips from us.</p>
+      <ul>
+        <li><a href="play/chill-sort/"><strong>Chill Sort</strong></a>: sort colored balls into tubes, melt frozen balls and save your fire balls for the right moment. 200 levels.</li>
+        <li><a href="play/blockbop/"><strong>BlockBop</strong></a>: an 8 by 8 block puzzle where every cleared line plays a note and each run ends as a short song.</li>
+        <li><a href="play/hoopnaut/"><strong>Hoopnaut</strong></a>: tap beside a basketball to bounce it through hoops from the sky into deep space. Classic and Endless modes.</li>
+        <li><a href="play/mirrolux/"><strong>Mirrolux</strong></a>: turn and move mirrors so one laser beam reaches every crystal, while staying clear of bombs.</li>
+      </ul>
+      <p>Your progress is kept in your browser on that device. Want to know who makes these games? Read <a href="about/">about the studio</a>, or see our <a href="seffaflik/">open ledger</a> of what the games earn and cost.</p></div>
+    </section>
     </div>
     <section id="about-page" class="site-panel studio-about-page wrap" hidden aria-labelledby="about-title">
-  <div class="about-heading"><div class="section-kicker" id="about-kicker">STÜDYOMUZU KEŞFET</div><h1 id="about-title">MERRY STATIC'e Hoş Geldiniz<span class="period">.</span></h1><p id="about-lead"></p></div>
+  <div class="about-heading"><div class="section-kicker" id="about-kicker">INDEPENDENT GAME STUDIO</div><h2 id="about-title">Welcome to MERRY STATIC<span class="period">.</span></h2><p id="about-lead"></p></div>
   <div class="about-grid">
     <div class="about-main">
       <h2 id="about-mission-title"></h2><p id="about-mission-body"></p>
@@ -89,28 +101,28 @@
 </section>
     <section id="apps-page" class="site-panel studio-apps-page wrap" hidden aria-labelledby="apps-title">
       <div class="section-heading app-section-heading">
-        <div><span class="section-kicker" id="apps-kicker">GÜNLÜK HAYATI KOLAYLAŞTIR</span><h1 id="apps-title">Uygulamalarımız<span class="period">.</span></h1></div>
-        <span class="count" id="apps-count">01 YAKINDA</span>
+        <div><span class="section-kicker" id="apps-kicker">MAKE EVERYDAY LIFE EASIER</span><h2 id="apps-title">Our Apps<span class="period">.</span></h2></div>
+        <span class="count" id="apps-count">01 COMING SOON</span>
       </div>
-      <p class="apps-intro" id="apps-intro">Az dokunuş, daha kolay bir gün.</p>
+      <p class="apps-intro" id="apps-intro">Fewer taps, an easier day.</p>
       <div id="apps-list" class="apps-list"></div>
     </section>
-    <section id="rate-page" class="site-panel studio-subpage wrap" hidden><div class="studio-subpage-card"><h1 id="rate-title">Bizi Puanla</h1><p id="rate-description">Yayınlanan oyunlarımızı mağazalarda değerlendirebilirsiniz.</p><div id="rate-list"></div></div></section>
+    <section id="rate-page" class="site-panel studio-subpage wrap" hidden><div class="studio-subpage-card"><h2 id="rate-title">Rate Us</h2><p id="rate-description">Rate our released games in the app stores.</p><div id="rate-list"></div></div></section>
     <section id="contact-page" class="site-panel studio-subpage wrap" hidden>
-      <div class="studio-subpage-card"><h1 id="contact-title">İletişim</h1><p id="contact-intro">Bize görüş ve önerilerini ilet.</p>
+      <div class="studio-subpage-card"><h2 id="contact-title">Contact</h2><p id="contact-intro">Send us your feedback and suggestions.</p>
         <form id="studio-contact-form">
-          <label><span id="label-type">Tür</span><select id="contact-type"><option value="game">Oyun</option><option value="app">Uygulama</option></select></label>
-          <label><span id="label-product">Oyun / Uygulama</span><select id="contact-product"></select><input id="contact-appname" type="text" maxlength="100" hidden placeholder="Uygulama adı" /></label>
-          <label><span id="label-topic">Konu</span><select id="contact-topic"><option value="complaint">Şikâyet / Hata</option><option value="suggestion">Öneri</option><option value="feedback">Görüş</option><option value="other">Diğer</option></select></label>
-          <label><span id="label-message">Mesajın</span><textarea id="contact-message" rows="6" maxlength="4000" required placeholder="Mesajınızı yazın..."></textarea></label>
+          <label><span id="label-type">Type</span><select id="contact-type"><option value="game">Game</option><option value="app">App</option></select></label>
+          <label><span id="label-product">Game / App</span><select id="contact-product"></select><input id="contact-appname" type="text" maxlength="100" hidden placeholder="App name" /></label>
+          <label><span id="label-topic">Topic</span><select id="contact-topic"><option value="complaint">Complaint / Issue</option><option value="suggestion">Suggestion</option><option value="feedback">Feedback</option><option value="other">Other</option></select></label>
+          <label><span id="label-message">Your message</span><textarea id="contact-message" rows="6" maxlength="4000" required placeholder="Write your message..."></textarea></label>
           <input class="contact-honeypot" id="contact-website" type="text" autocomplete="off" tabindex="-1" aria-hidden="true" name="_honey" />
-          <button type="submit" id="contact-submit">E-posta taslağını aç ↗</button>
-          <p id="contact-hint">Mesajınız doğrudan MERRY STATIC ekibine iletilir; e-posta uygulaması açılmaz.</p>
+          <button type="submit" id="contact-submit">Send Message ↗</button>
+          <p id="contact-hint">Your message is sent to our studio without opening an email app.</p>
           <p id="contact-result" role="status" aria-live="polite" hidden></p>
         </form><a href="mailto:merrystaticgamesstudio@gmail.com">merrystaticgamesstudio@gmail.com</a>
       </div>
     </section>
   </main>
-  <footer class="footer wrap"><div class="footer-brand">MERRY STATIC<span>✦</span></div><p>© <span id="year"></span> MERRY STATIC GAMES STUDIOS</p><span data-en="Made for play." data-tr="Eğlence için üretildi.">Made for play.</span><div class="footer-social"><a href="https://sweet-dolphin-e7f8bc.netlify.app/" target="_blank" rel="noopener noreferrer">Privacy ↗</a><a href="https://www.youtube.com/channel/UCn2BWX-E-0_g5EwpcqCkIXA" target="_blank" rel="noopener noreferrer" aria-label="MERRY STATIC YouTube">YouTube ↗</a><a href="https://www.instagram.com/merrystaticgamesstudio/" target="_blank" rel="noopener noreferrer" aria-label="MERRY STATIC Instagram">Instagram ↗</a></div></footer>
+  <footer class="footer wrap"><div class="footer-brand">MERRY STATIC<span>✦</span></div><p>© <span id="year"></span> MERRY STATIC GAMES STUDIOS</p><span data-en="Made for play." data-tr="Eğlence için üretildi.">Made for play.</span><div class="footer-social"><a href="about/" id="footer-about">About</a><a href="contact/" id="footer-contact">Contact</a><a href="https://sweet-dolphin-e7f8bc.netlify.app/" target="_blank" rel="noopener noreferrer" id="footer-privacy">Privacy ↗</a><a href="https://www.youtube.com/channel/UCn2BWX-E-0_g5EwpcqCkIXA" target="_blank" rel="noopener noreferrer" aria-label="MERRY STATIC YouTube">YouTube ↗</a><a href="https://www.instagram.com/merrystaticgamesstudio/" target="_blank" rel="noopener noreferrer" aria-label="MERRY STATIC Instagram">Instagram ↗</a></div></footer>
 </body>
 </html>
