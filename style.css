@@ -275,3 +275,6 @@ body.is-rate-page .footer-social{display:none}
 .doc-page ul{padding-left:22px}.doc-page li{margin:6px 0}.doc-page a{color:#2f5aa8}.doc-lead{font-size:18px!important;color:#2a3450!important}
 .doc-mail{font-size:19px!important;font-weight:800}
 @media(max-width:560px){.doc-topbar{height:auto;flex-wrap:wrap;padding:14px 0}.doc-nav{margin-left:0;width:100%;justify-content:flex-start}.doc-page{padding:30px 0 44px}.doc-page p,.doc-page li{font-size:15px}}
+/* Card fixes (30 Dec): corner decoration sits clear of the rounded corner; "Other Platforms" gets a full row on phones */
+.live-card .corner-orb{right:34px;width:56px;height:6px;border-radius:100px 100px 0 0}
+@media(max-width:560px){.live-card .platform-more{grid-column:1/-1}.live-card .platform-more>summary{padding:8px 12px;font-size:11px}}
