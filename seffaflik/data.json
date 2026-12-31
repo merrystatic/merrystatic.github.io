@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-30T03:37:27+03:00",
+ "updated_at": "2026-12-31T03:37:18+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
-    "gelir": 169.05,
-    "oynanma": 1418
+    "gelir": 169.07,
+    "oynanma": 1433
    },
    "bu_ay": {
-    "gelir": 89.87,
-    "oynanma": 951
+    "gelir": 89.89,
+    "oynanma": 966
    }
   },
   "haftalik": [
@@ -51,8 +51,8 @@
    },
    {
     "bas": "2026-12-28",
-    "gelir": 6.07,
-    "oynanma": 78
+    "gelir": 6.09,
+    "oynanma": 93
    }
   ],
   "oyunlar": [
@@ -85,8 +85,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 152.85,
-    "oynanma": 1062
+    "gelir": 152.87,
+    "oynanma": 1070
    },
    {
     "id": "blockbop",
@@ -114,7 +114,7 @@
      }
     ],
     "gelir": 12.59,
-    "oynanma": 37
+    "oynanma": 39
    },
    {
     "id": "hoopnaut",
@@ -146,7 +146,7 @@
      }
     ],
     "gelir": 0.0,
-    "oynanma": 273
+    "oynanma": 278
    },
    {
     "id": "mirrolux",
