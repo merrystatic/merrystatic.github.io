@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T03:37:18+03:00",
+ "updated_at": "2027-01-01T03:37:12+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
     "gelir": 169.07,
-    "oynanma": 1433
+    "oynanma": 1437
    },
    "bu_ay": {
-    "gelir": 89.89,
-    "oynanma": 966
+    "gelir": 0.0,
+    "oynanma": 0
    }
   },
   "haftalik": [
@@ -52,7 +52,7 @@
    {
     "bas": "2026-12-28",
     "gelir": 6.09,
-    "oynanma": 93
+    "oynanma": 97
    }
   ],
   "oyunlar": [
@@ -86,7 +86,7 @@
      }
     ],
     "gelir": 152.87,
-    "oynanma": 1070
+    "oynanma": 1074
    },
    {
     "id": "blockbop",
@@ -224,7 +224,7 @@
    "toplam_bas": "2026-11-22",
    "takipci": {
     "instagram": 31,
-    "youtube": 5
+    "youtube": 6
    }
   },
   "gelistirme": [
