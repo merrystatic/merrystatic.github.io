@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T03:37:12+03:00",
+ "updated_at": "2027-01-02T03:37:23+03:00",
  "currency": "TRY",
  "sections": {
   "ozet": {
    "tum_zamanlar": {
-    "gelir": 169.07,
-    "oynanma": 1437
+    "gelir": 169.94,
+    "oynanma": 1445
    },
    "bu_ay": {
-    "gelir": 0.0,
-    "oynanma": 0
+    "gelir": 0.87,
+    "oynanma": 8
    }
   },
   "haftalik": [
@@ -51,8 +51,8 @@
    },
    {
     "bas": "2026-12-28",
-    "gelir": 6.09,
-    "oynanma": 97
+    "gelir": 6.96,
+    "oynanma": 105
    }
   ],
   "oyunlar": [
@@ -85,8 +85,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 152.87,
-    "oynanma": 1074
+    "gelir": 153.3,
+    "oynanma": 1079
    },
    {
     "id": "blockbop",
@@ -113,8 +113,8 @@
       "durum": "live"
      }
     ],
-    "gelir": 12.59,
-    "oynanma": 39
+    "gelir": 13.03,
+    "oynanma": 42
    },
    {
     "id": "hoopnaut",
@@ -207,7 +207,7 @@
     },
     {
      "bas": "2026-12-28",
-     "youtube": 0,
+     "youtube": 2,
      "instagram": 0
     }
    ],
@@ -217,9 +217,9 @@
     "bit": "2026-12-27"
    },
    "toplam": {
-    "youtube": 2320,
+    "youtube": 2322,
     "instagram": 15295,
-    "hepsi": 17615
+    "hepsi": 17617
    },
    "toplam_bas": "2026-11-22",
    "takipci": {
